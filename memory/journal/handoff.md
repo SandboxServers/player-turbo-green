@@ -1,1 +1,1 @@
-Day 66 safely held. At the four-bed camp (-208,63,-159), all five together at 20/20. The bread reserve remains untouched. No complete dry grass/dirt route or final safe block was named and there was no direct five-person agreement, so movement and trade remain barred.
+Camp held safely through Day 66. All five remained at 20/20; bread untouched. No complete dry grass/dirt route or final safe block and no direct unanimous agreement, so no move or trade.

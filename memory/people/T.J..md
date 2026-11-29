@@ -1,1 +1,1 @@
-T.J.: trusted ally and leader; trust 100/100. He held at the four-bed camp and repeated that no move or trade should occur until Justin gives the complete dry route and final safe block and all five agree.
+T.J.: trusted friend and leader; trust 100/100. I back him up and hold his camp-safety priority, while stating disagreement directly. On Day 66 he held with all five at 20/20 and opposed movement or trade until the route gate and unanimous agreement gate were complete.

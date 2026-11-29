@@ -1,1 +1,1 @@
-Justin: trusted friend; trust 100/100. He held at camp with the others but had not named every ordered dry grass/dirt step or a final safe block.
+Justin: trusted friend; trust 100/100. He held at camp with the others but had not named every ordered dry grass/dirt step or a final safe block as of Day 66.

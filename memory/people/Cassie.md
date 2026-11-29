@@ -1,1 +1,1 @@
-Cassie: trusted friend; trust 100/100. She held at the four beds and kept the route and unanimous-agreement gates unresolved.
+Cassie: trusted friend; trust 100/100. She held at the four beds and kept the route and unanimous-agreement gates unresolved through Day 66.
