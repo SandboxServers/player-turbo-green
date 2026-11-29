@@ -1,1 +1,1 @@
-T.J.: camp ally and team leader. Trust 100/100. Stayed with the five through Day 69 and supported the camp hold; no unauthorized move or trade.
+Trust: 100/100. T.J. is leading the camp hold and backed the separate unanimous no-movement proposal.

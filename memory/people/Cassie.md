@@ -1,1 +1,1 @@
-Cassie: loyal camp ally. Trust 100/100. Stayed at the four-bed camp through Day 72 and backed the hold: no movement or trade without direct agreement to a separately named action.
+Trust: 100/100. Cassie held camp and directly agreed to the no-movement, no-trade hold.

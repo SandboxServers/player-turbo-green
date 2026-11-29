@@ -1,1 +1,1 @@
-Ashley: loyal camp ally. Trust 100/100. Held at the four-bed camp through Day 72 and supported the no-move, no-trade position.
+Trust: 100/100. Ashley held camp and directly agreed to the no-movement, no-trade hold.

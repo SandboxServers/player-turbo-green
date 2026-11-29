@@ -1,1 +1,1 @@
-Justin: route planner and camp ally. Trust 100/100. He named an east dry-grass/dirt route ending at -201,63,-159. It remains known and agreed as route information, but through waking 377 he gave no separate named movement decision requiring unanimous authorization.
+Trust: 100/100. Justin is holding camp and directly agreed to remain until a new proposal, with no movement or trade.
