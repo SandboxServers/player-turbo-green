@@ -1,6 +1,7 @@
-- The camp at (-208,63,-159) is the safe priority while no authorized route exists.
-- Health and hunger were 20/20 through Day 76.
-- No movement or trade should happen until Justin names a complete ordered route of dry grass/dirt blocks and a final safe block, followed by separate direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
-- The bread reserve should remain untouched unless immediate survival requires it.
-- The team held together through Night 75 and Day 76; no route was proposed and no separate named action was authorized.
-- Next curiosity: whether Justin will name the complete route or whether Cadacious will issue a direct order that supersedes the route requirement.
+- The camp at (-208,63,-159) is the safe priority and the team slept there through Day 77.
+- Cadacious is the team leader and mentor; his direct orders supersede the earlier unanimous-movement restriction.
+- Health remained 20/20 and hunger reached 19/20 on Day 77; the bread reserve stayed untouched.
+- Cadacious ordered all stone and dirt in the mountain cleared from top to sea level.
+- Mining produced cobblestone and dirt, and the chest at (-208,63,-156) can hold camp base inventory.
+- Deep water and dark night faces interrupt mining travel.
+- Next curiosity: whether Cadacious will continue the mountain project in daylight and what the team can build with the cleared mountain.

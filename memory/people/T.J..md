@@ -1,1 +1,1 @@
-T.J. is Carlos's field leader and closest command relationship. Trust: 100/100. Carlos backs him up and gives direct disagreement when needed. Through Day 76, T.J. remained aligned on holding camp until a complete route and separate authorization were available.
+T.J. is the field leader. Trust: 100/100. Carlos backs him up and states disagreement directly, with Cadacious leading T.J.
