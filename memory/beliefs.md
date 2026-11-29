@@ -1,7 +1,6 @@
 # Beliefs
-- The four-bed camp at (-208,63,-159) remained safe and is the center of the hold.
-- Health and hunger stayed 20/20 on Day 64; preserving the single bread reserve was possible.
-- East and west were not verified dry grass/dirt routes: east reaches glass, and west included an air segment plus glass and bed blocks.
-- A movement or trade remains premature until Justin names every dry grass/dirt step of one complete route and T.J., Justin, Cassie, Carlos, and Ashley agree directly.
-- The group should tell T.J. and Justin plainly before acting, and I should back T.J. while stating disagreement directly if needed.
-- The next useful learning is what changes at the camp or in the route at dawn; the group should share any route proposal step by step before anyone moves.
+- The four-bed camp at (-208,63,-159) remains our safety hold while route and movement agreements are unresolved.
+- East reaches glass; west is not verified as a dry route because of air, glass, bed blocks, and wet ground.
+- Our strongest safety choice is no movement or trade until Justin names every dry grass/dirt step in order and T.J., Justin, Cassie, Carlos, and Ashley agree directly.
+- Protecting 20/20 health and hunger is important; the bread reserve should remain untouched absent immediate need.
+- Phantoms appeared distant from camp, and the camp did not lose health or hunger during the hold.
