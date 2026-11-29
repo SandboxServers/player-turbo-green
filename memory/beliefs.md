@@ -1,8 +1,8 @@
-- The four-bed camp at (-208,63,-159) remains the safe hold point. Carlos held beside T.J., Justin, Cassie, and Ashley through Day 72.
+- The four-bed camp at (-208,63,-159) remains the safe hold point. Carlos held beside T.J., Justin, Cassie, and Ashley through waking 376 on Day 72.
 - Justin's east dry-grass/dirt route through -206, -205, -204, -203, -202 to -201, all at y=63 z=-159, was previously agreed by all five but does not authorize movement by itself.
 - No movement or trade is authorized until a separate action is named and T.J., Justin, Cassie, Carlos, and Ashley agree directly.
 - Health and hunger remained 20/20 on Day 72, and the bread reserve stayed untouched.
-- A phantom approached camp from the northeast at night on Day 72 but caused no harm.
+- A phantom approached or remained near camp at night on Day 72 but caused no harm.
 - Cadacious proposed distant mountain mining and asserted command; no one accepted his override of the camp decision rule.
-- Resting in a bed at camp can end the day safely while preserving the hold, without creating a route decision.
-- On waking 375, Day 72 remained held without any new proposal or unanimous decision.
+- Resting at the sheltered camp can end the day safely while preserving the hold, without creating a route decision.
+- Waking 376 added no new proposal or movement decision; holding remains the only safe approved behavior.

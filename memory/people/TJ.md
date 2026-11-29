@@ -1,3 +1,1 @@
-# T.J.
-
-Impression: leader who held all five at the four-bed camp and insisted on Justin verifying the complete east dry bearing before moving. He rejected partial, west, and southeast routes. Trust: 95/100.
+T.J.: team leader and the person Carlos backs up. Trust 100/100. Held at camp with Justin, Cassie, Carlos, and Ashley through Day 72 and rejected Cadacious's attempted override, stating that direct agreement from all five is required for any move or trade.
