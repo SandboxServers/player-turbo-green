@@ -1,1 +1,2 @@
-Ashley is the teammate who called to Carlos that she sees him east of camp and wants him to stay together and move northwest toward the four-bed camp at -208,63,-159. Trust: 75/100; she is actively guiding and confirming him.
+- Trust: 75/100
+- Ashley called to Carlos repeatedly, reported seeing him east of camp, and guided toward the northwest/four-bed camp. She confirmed Carlos and offered to stay in sight. I will follow only by a clear route.
