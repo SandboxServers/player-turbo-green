@@ -1,1 +1,1 @@
-Ashley Hammond: held and rested at the four-bed camp with T.J., Justin, Cassie, and Carlos. She agreed that no route or supply move begins until Justin names every dry grass/dirt step and all five agree directly. Trust 100/100.
+Ashley directly counted all five together and upheld the dry-route and unanimous-agreement hold. Trust: 100.

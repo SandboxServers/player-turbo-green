@@ -1,1 +1,1 @@
-Cassie Chan: directly agreed to hold at the four-bed camp, declined the southeast trader and unsafe supply movement, and counted all five together. Trust 100/100.
+Cassie directly agreed to hold and confirmed glass on a southwest/south approach. Trust: 100.

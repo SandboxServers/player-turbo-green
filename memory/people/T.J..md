@@ -1,1 +1,1 @@
-T.J. Johnson: direct and firm about holding the four-bed camp until Justin names a complete dry grass/dirt route and all five agree. Trust 100/100. He backed the no-move, no-supply decision and stayed among the group.
+T.J. directly agreed to hold at the camp and repeated the requirement that Justin provide every dry route step and all five agree. Trust: 100. I back him and state disagreement directly.

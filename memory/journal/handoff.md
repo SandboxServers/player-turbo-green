@@ -1,1 +1,1 @@
-Day 59 held at the four-bed camp. No move or supply run. Health/hunger 20/20. Justin has not confirmed a complete dry route; all five must agree directly before movement.
+Holding at the four-bed camp near (-208,63,-159) at dusk. Health/hunger 20/20. All five directly agree to hold; no move or trade until Justin names a complete dry grass/dirt route.
