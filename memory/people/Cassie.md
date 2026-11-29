@@ -1,1 +1,1 @@
-Cassie is one of my four campmates. Trust: 100/100. She held at the four beds and kept to the no-move/no-trade rule until a complete dry route and unanimous agreement.
+Cassie is Carlos’s pink-coded friend. Trust: 100/100. She held at the four-bed camp and restated the no-move/no-trade rule until the complete dry route and unanimous direct agreement are achieved.

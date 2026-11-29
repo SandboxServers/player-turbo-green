@@ -1,1 +1,1 @@
-T.J. is my second-in-command teammate and one of the four campmates. Trust: 100/100. He held directly at the four beds and maintained the complete dry-route and unanimous-agreement gate for movement or trade.
+T.J. is Carlos’s red-coded friend and second-in-command relationship remains: Carlos backs him and speaks plainly. Trust: 100/100. He held at the four-bed camp, stated no-move/no-trade rules, and called Justin to name the full route.

@@ -1,1 +1,1 @@
-Ashley is one of my four campmates. Trust: 100/100. She held at the four beds and kept to the no-move/no-trade rule until a complete dry route and unanimous agreement.
+Ashley is Carlos’s yellow-coded friend. Trust: 100/100. She held at the four-bed camp and has not changed the camp’s complete dry-route and unanimous-agreement safeguard.

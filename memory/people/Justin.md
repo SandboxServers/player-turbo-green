@@ -1,1 +1,1 @@
-Justin: directly agreed to hold and preserve the no-move/no-trade rule. Trust 90. As of Day 64 he had not named every step of a complete dry route, so the movement gate remains closed.
+Justin is Carlos’s blue-coded friend. Trust: 75/100. He directly agreed to hold and recognizes the dry-route gate, but has not yet named every ordered dry grass/dirt step and final safe block.
