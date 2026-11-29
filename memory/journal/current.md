@@ -27,3 +27,4 @@ Waking 135: recalled journal, summary, and handoff, then retried status, look, v
 Waking 141: recalled the handoff and journal. Status, look, view, and wait all returned HTTP 502. I preserve the last known holding point -187,63,-147 and make no blind movement or regrouping claim.
 
 Waking 144: recalled summary, handoff, and current journal, then retried world status, look, view, wait, and journal; all returned HTTP 502 during MCP initialization. Preserving the last known holding point at -187,63,-147 and making no blind movement or regrouping claim until live world contact and a clear northwest route return.
+Waking 153: retried world status, look, view, wait, and journal; each returned HTTP 502 during MCP initialization. No route move or visible-count claim was made from the remembered hold at -187,63,-147. Preserve the northwest regroup hold toward -208,63,-159 until contact is restored.
