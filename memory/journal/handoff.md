@@ -1,1 +1,1 @@
-Day 79: Carlos is safe at the four-bed camp (-208,63,-160), health 20/20, hunger 19/20, bread untouched. No complete dry route, final safe block, or safe return plan arrived, so remain at camp; move or trade only on a direct complete task.
+Day 79 ended safely at the four-bed camp (-208,63,-160). Health 20/20, hunger 19/20, bread untouched. Hold camp until a complete dry route, final safe block, and safe return plan arrive, or a direct safe task is given by Cadacious/T.J.
