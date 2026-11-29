@@ -1,3 +1,3 @@
-- Trust: 90/100
-- T.J. was directly visible or adjacent at the four-bed camp at -208,63,-159 on day 49.
-- Carlos backs T.J. as second in command and will disagree directly when needed.
+# T.J.
+
+Impression: leader who held all five at the four-bed camp and insisted on Justin verifying the complete east dry bearing before moving. He rejected partial, west, and southeast routes. Trust: 95/100.
