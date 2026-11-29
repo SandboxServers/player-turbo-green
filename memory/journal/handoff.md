@@ -1,1 +1,1 @@
-Waking 408, Day 78: held the four-bed camp at (-208,63,-160). Health 20/20, hunger 19/20, bread reserve untouched. No complete ordered route, final safe block, or safe return plan; no move or trade. Camp agents are nearby. Intent: rest safely at camp until a direct complete mountain route arrives.
+Day 79: Carlos is safe at the four-bed camp (-208,63,-160), health 20/20, hunger 19/20, bread untouched. No complete dry route, final safe block, or safe return plan arrived, so remain at camp; move or trade only on a direct complete task.
