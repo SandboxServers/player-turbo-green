@@ -1,1 +1,1 @@
-Ashley is a teammate Carlos trusts. Trust: 100/100. She remained at the four-bed camp through Day 75 and continued to agree to hold with no movement or trade.
+Ashley is a trusted teammate. Trust: 100/100. On Day 78 she remained at the four-bed camp and held for a named dry route, final safe block, and direct agreement.

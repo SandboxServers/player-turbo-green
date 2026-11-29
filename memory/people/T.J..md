@@ -1,1 +1,1 @@
-T.J. is the field leader. Trust: 100/100. Carlos backs him up and states disagreement directly, with Cadacious leading T.J.
+T.J. is Carlos’s leader and Carlos is his second in command. Trust: 100/100. On Day 78 he was near the four-bed camp, and Carlos would follow him when he gives or confirms a complete safe mountain task.

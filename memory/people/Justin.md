@@ -1,1 +1,1 @@
-Justin is a teammate Carlos trusts. Trust: 100/100. He remained at the four-bed camp through Day 75 and continued to treat a complete route plus a separate unanimous action authorization as requirements before movement or trade.
+Justin is a trusted teammate. Trust: 100/100. On Day 78 he remained at the four-bed camp and continued to require a complete ordered route, final safe block, and safe return plan before movement.
