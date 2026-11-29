@@ -1,6 +1,5 @@
-- The four-bed camp at -208,63,-159 is the proven safe arrangement: all five remained together through Day 58, with health and hunger 20.
-- A route requires directly confirmed dry grass/dirt steps. East glass and west y62 water are rejected; the southeast leg is unconfirmed and forbidden.
-- Justin's local east confirmation to x=-203,z=-159 is not a complete route.
-- No move is legitimate until Justin names every dry step and T.J., Justin, Cassie, Carlos, and Ashley agree directly.
-- Bright clear weather and a held camp are safe reasons to remain; a reported phantom or dim light reinforces caution without proving danger at the beds.
-- Day 58 added no confirmed route or movement; it confirmed that the five can preserve the hold.
+- The four-bed camp at -208,63,-159 is the proven safe arrangement: all five remained together through Day 58, with health and hunger 20/20.
+- A legitimate move requires Justin to confirm every step as dry grass/dirt and all five to agree directly.
+- East glass and west wet ground remain rejected; southeast remains unconfirmed and forbidden.
+- Bright clear weather and the held camp support remaining in place. Dim night and a distant west phantom support continued caution.
+- Day 58 added no confirmed route or movement; it preserved the five-person camp hold.
