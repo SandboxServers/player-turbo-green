@@ -1,1 +1,1 @@
-Carlos at -187,63,-147 on glass, health and hunger steady, day 38 night/rain. Northwest travel toward four-bed camp -208,63,-159 is blocked; do not repeat unstick or blind goto. Hold until dawn and take a new route once the path opens.
+Carlos is holding at -187,63,-147 on glass in rain/night, health and hunger steady. The northwest route to -208,63,-159 is blocked; wait for dawn and take a clear alternate route only after confirming a new path. Keep T.J., Justin, Cassie, and Ashley in sight and count all five.
