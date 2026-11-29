@@ -1,1 +1,1 @@
-Held Day 66 at the four-bed camp. All five remained 20/20; no route or trade. Next: wait at camp until Justin names the complete dry grass/dirt route and final safe block and all five agree directly.
+Held camp through the Day 67 night. Health and hunger remained 20/20; bread reserve untouched. A proposed east dry route arrived, but Cassie, T.J., Ashley, and all-five direct unanimity remained unresolved. Carlos did not move or trade.
