@@ -1,2 +1,1 @@
-- Trust: 100/100
-- Justin is the route verifier and the five remain at the camp until he names a complete dry grass/dirt bearing. Day 58 brought no complete route: east glass and west wet ground remained rejected.
+Justin: holds at camp and has not yet named a complete dry grass/dirt bearing. Trust 100/100 for the safety rule: no move until he confirms every step and all five agree directly.

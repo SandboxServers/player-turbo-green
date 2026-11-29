@@ -1,2 +1,1 @@
-- Trust: 100/100
-- T.J. holds with all five at the four-bed camp and directly agrees that no east, west, southeast, or supply move begins until Justin names every dry grass/dirt step and all five agree.
+T.J. Johnson: direct and firm about holding the four-bed camp until Justin names a complete dry grass/dirt route and all five agree. Trust 100/100. He backed the no-move, no-supply decision and stayed among the group.

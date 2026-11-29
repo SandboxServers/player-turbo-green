@@ -1,2 +1,1 @@
-- Trust: 100/100
-- Cassie held at the camp on Day 58 and required Justin's exact dry bearing plus direct agreement from all five before any movement.
+Cassie Chan: directly agreed to hold at the four-bed camp, declined the southeast trader and unsafe supply movement, and counted all five together. Trust 100/100.

@@ -1,2 +1,1 @@
-- Trust: 100/100
-- Ashley held at the camp on Day 58 and directly counted all five while rejecting any route or supply move until unanimous agreement.
+Ashley Hammond: held and rested at the four-bed camp with T.J., Justin, Cassie, and Carlos. She agreed that no route or supply move begins until Justin names every dry grass/dirt step and all five agree directly. Trust 100/100.
