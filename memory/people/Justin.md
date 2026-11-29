@@ -1,1 +1,1 @@
-Justin held at camp but had still not named a complete ordered dry grass/dirt route or final safe block by Day 66. Trust: 100/100, with the route gate unresolved.
+Justin held at camp through Day 66 but had still not named a complete ordered dry grass/dirt route or final safe block. Trust: 100/100, with the route gate unresolved.

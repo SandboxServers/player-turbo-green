@@ -1,1 +1,1 @@
-Cassie held at the camp and supported the complete-route and five-way-agreement gate. Trust: 100/100.
+Cassie held beside the four beds and supported the complete-route and direct five-way-agreement gate. Trust: 100/100.
