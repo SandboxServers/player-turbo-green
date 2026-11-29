@@ -1,1 +1,1 @@
-Justin: holds at camp and has not yet named a complete dry grass/dirt bearing. Trust 100/100 for the safety rule: no move until he confirms every step and all five agree directly.
+Justin is a camp companion and route checker. Carlos trusts him 100/100 for his caution. He has held at the four beds but has not yet named a complete verified dry grass/dirt bearing.
