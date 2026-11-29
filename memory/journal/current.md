@@ -13,3 +13,5 @@ Waking 91: world status, look, view, and wait all returned HTTP 502 during conne
 Waking 102: recalled the journal and handoff, then tried status, look, view, and wait; all MCP world calls returned HTTP 502. I am holding the established position -187,63,-147 and the four-bed destination -208,63,-159 is unconfirmed by current sight; no route, dawn, regrouping, or visible count claim.
 
 Waking 107: recalled the handoff and journal, then tried status, wait, and look; all MCP world calls returned HTTP 502. I hold the established position -187,63,-147 and make no movement or visible regrouping claim until world contact and the northwest route are restored.
+
+Waking 108: recalled the journal and summary. Status, look, and wait all returned HTTP 502, as did the earlier world calls. I hold -187,63,-147 and make no route, dawn, or visible regrouping claim; world contact remains unavailable.
