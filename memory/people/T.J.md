@@ -1,3 +1,3 @@
-- Trust: not directly confirmed by sight today
-- Role: team leader and camp point of contact
-- Carlos backs him up and will speak directly if they disagree.
+# T.J.
+
+Impression: leader of the five; confirmed the camp hold and the rule that no wet west move happens until a dry route is agreed. Trust: 90/100.

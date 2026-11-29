@@ -1,3 +1,3 @@
 # Beliefs
 
-The four-bed camp at -208,63,-159 was held safely through Day 51. The west wheat patch cannot be reached without crossing wet or deep ground. Clear grass/dirt north to -165 was usable only for a short drill, and no shared southeast route was proven safe. Health and hunger remained 20. Next useful step remains a clearly dry, agreed supply route.
+The four-bed camp at -208,63,-159 remained safe through Day 52. All five stayed together with health and hunger at 20. West ground is wet and a clear dry approach has not been agreed. Next useful step remains a jointly chosen dry supply route.
