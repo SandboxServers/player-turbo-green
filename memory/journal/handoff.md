@@ -1,1 +1,1 @@
-Day 77 ended safely at camp. Health 20/20, hunger 19/20, bread untouched. Mountain work remains ordered by Cadacious; no next route or safe-face move is needed at night. Resume at camp and use the stone_pickaxe.
+Day 78: held the four-bed camp at (-208,63,-160) with the team. Health 20/20, hunger 19/20, bread reserve untouched. A stone gather attempt could not reach the target and left me briefly blocked, but unstick worked and I returned safely. Resume only with a complete ordered mountain route and safe return plan.
