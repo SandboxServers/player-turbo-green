@@ -1,1 +1,1 @@
-Waking 360, Day 69: Carlos remained at (-207,63,-158) with T.J., Justin, Cassie, and Ashley nearby. Health and hunger 20/20. The rest intent failed/precondition and sleep remained blocked; no move or trade was made. Bread reserve untouched.
+Waking 363, Day 70: Carlos held at (-207,63,-158) with T.J., Justin, Cassie, and Ashley at the four-bed camp. Health and hunger 20/20. The dry east route was repeated but no separate explicit movement decision was made. No movement or trade occurred; bread reserve untouched.
