@@ -1,1 +1,1 @@
-Holding at the four-bed camp near (-208,63,-159) at dusk. Health/hunger 20/20. All five directly agree to hold; no move or trade until Justin names a complete dry grass/dirt route.
+Day 61 ended safely at the four-bed camp at (-208,63,-159). All five remain agreed on hold; no complete dry route or trade plan is active.
