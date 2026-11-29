@@ -1,1 +1,1 @@
-Waking 130 hold: world MCP contact failed across status, look, view, wait, speech, and journal with HTTP 502. Last known position -187,63,-147; four-bed camp -208,63,-159. Preserve the hold and retry world contact before blind movement. No visible regroup count is confirmed.
+Waking 131 hold: world MCP contact remains unavailable. Status, look, view, wait, and journal all returned HTTP 502. Last known position -187,63,-147; four-bed camp -208,63,-159. Preserve the hold, do not move blind, and retry world contact before any regroup attempt.
