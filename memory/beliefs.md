@@ -1,5 +1,5 @@
-- The four-bed camp at -208,63,-159 is the proven safe arrangement: all five were together at the start and end of Day 56, with health and hunger 20.
-- A route must consist of directly confirmed dry grass/dirt steps. East glass at x=-208 through -198, y=63 is rejected; west y62 ground has water and is rejected; the southeast leg is unconfirmed and remains forbidden.
-- Justin's local confirmation east to x=-203,z=-159 is not a complete route.
+- The four-bed camp at -208,63,-159 is the proven safe arrangement: all five remained together through Day 56, with health and hunger 20.
+- A route requires directly confirmed dry grass/dirt steps. East glass from x=-208 through -198 at y=63 is rejected; west y62 ground has water and is rejected; the southeast leg is unconfirmed and forbidden.
+- Justin's local east confirmation to x=-203,z=-159 is not a complete route.
 - No move is legitimate until Justin names every dry step and T.J., Justin, Cassie, Carlos, and Ashley agree directly.
-- Dim rain and thunder make the hold safer than route exploration.
+- Dim thunder and night make holding safer than route exploration.
