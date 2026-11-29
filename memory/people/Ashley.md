@@ -1,0 +1,2 @@
+- Trust: not directly confirmed by sight today
+- Reported among the people Carlos should regroup beside the four beds.

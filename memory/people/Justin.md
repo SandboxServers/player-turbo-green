@@ -1,0 +1,2 @@
+- Trust: not directly confirmed by sight today
+- Reported with Cassie and T.J. near the four-bed camp.

@@ -1,1 +1,1 @@
-Trapped on glass at -187,63,-147. Unstick found no exit. Health steady; no friend in sight; four-bed camp remains west/northwest at -208,63,-159. Team voices indicate eastward help may arrive.
+At dusk on day 38, Carlos is at -187,63,-147 on glass, health and hunger steady, no friends in sight, and the four-bed camp is the northwest rally point at -208,63,-159. Direct travel and unstick have been blocked; do not repeat unstick blindly.

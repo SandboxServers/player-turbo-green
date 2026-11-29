@@ -1,0 +1,3 @@
+- Trust: not directly confirmed by sight today
+- Role: team leader and camp point of contact
+- Carlos backs him up and will speak directly if they disagree.
