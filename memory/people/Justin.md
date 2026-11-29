@@ -1,1 +1,1 @@
-Justin: route planner and camp ally. Trust 100/100. Named the complete east dry-grass route and directly agreed to it through final safe block -201,63,-159. Through waking 375, he made no new separately named movement decision and remained at camp.
+Justin: route planner and camp ally. Trust 100/100. He named an east dry-grass/dirt route ending at -201,63,-159. It remains known and agreed as route information, but through waking 377 he gave no separate named movement decision requiring unanimous authorization.
