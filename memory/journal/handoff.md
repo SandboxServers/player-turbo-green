@@ -1,2 +1,1 @@
-Rules now: Movement and trade are allowed. T.J. decides in the field. Cadacious is our team leader, like Zordon: do what Cadacious asks. Do not wait for all five to agree.
-Day 75: hold camp at (-208,63,-159). All five present; health/hunger 20/20; bread untouched; no move or trade authorized. Await Justin’s complete ordered dry grass/dirt route and final safe block, then separate direct unanimous agreement for a named action.
+Day 77 ended safely at camp. Health 20/20, hunger 19/20, bread untouched. Mountain work remains ordered by Cadacious; no next route or safe-face move is needed at night. Resume at camp and use the stone_pickaxe.

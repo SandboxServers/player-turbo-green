@@ -1,7 +1,1 @@
-- The camp at (-208,63,-159) is the safe priority and the team slept there through Day 77.
-- Cadacious is the team leader and mentor; his direct orders supersede the earlier unanimous-movement restriction.
-- Health remained 20/20 and hunger reached 19/20 on Day 77; the bread reserve stayed untouched.
-- Cadacious ordered all stone and dirt in the mountain cleared from top to sea level.
-- Mining produced cobblestone and dirt, and the chest at (-208,63,-156) can hold camp base inventory.
-- Deep water and dark night faces interrupt mining travel.
-- Next curiosity: whether Cadacious will continue the mountain project in daylight and what the team can build with the cleared mountain.
+Cadacious is the team leader, and a direct order outranks the earlier camp-hold restriction. The four-bed camp at (-208,63,-159) is a secure rally point. Dim night light and flooded or difficult terrain require caution. Clearing the mountain is safest and clearest when taken in small, visible face sections and returned to camp after work.
