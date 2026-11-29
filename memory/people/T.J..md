@@ -1,0 +1,1 @@
+Impression: T.J. is leading the camp calmly and checked the west wheat route before returning rather than pushing into wet ground. Trust: 95/100. Carlos backs him up and will speak directly if they disagree.

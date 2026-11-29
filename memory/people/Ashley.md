@@ -1,3 +1,1 @@
-- Trust: 75/100
-- Ashley was directly visible beside the four-bed camp on day 49 and is one of the five jointly confirmed at -208,63,-159.
-- She previously helped guide Carlos toward the camp.
+Impression: Ashley remained at the camp, counted the five together, and favored holding until a safe route was chosen. Trust: 92/100.

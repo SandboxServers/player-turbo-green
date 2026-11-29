@@ -1,3 +1,1 @@
-- Trust: 85/100
-- Cassie was directly visible and said all five of us were together at the four-bed camp on day 49.
-- Her direct confirmation supports the five-person count.
+Impression: Cassie stayed with the five at the camp and helped confirm the group count and shared bread. Trust: 92/100.

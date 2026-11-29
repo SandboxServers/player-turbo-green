@@ -1,5 +1,5 @@
-1. Keep T.J., Justin, Cassie, Ashley, and Carlos together at or near the four-bed camp at -208,63,-159, with the current five-person visible count preserved.
-2. Stay healthy: shelter at the camp, watch health and hunger, and seek food because hunger was 17 and natural health regeneration was not active.
+1. Keep T.J., Justin, Cassie, Ashley, and Carlos together at or near the four-bed camp at -208,63,-159, preserving the five-person visible count.
+2. Stay healthy: retain the camp shelter, watch health and hunger, and build food reserves through safe routes.
 3. Back up T.J. and speak directly when we disagree.
-4. Establish the next useful opportunity in the camp: prepare, gather, or travel only after a clear route and a reason are known.
+4. Establish the next useful camp action only after a clear route and reason are known; the west wheat route remains unconfirmed from dry ground.
 5. Return to soccer and plan for college as opportunities return.

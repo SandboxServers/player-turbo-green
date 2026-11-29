@@ -1,3 +1,1 @@
-- Trust: 85/100
-- Justin was visible in the camp alongside Carlos on day 49.
-- He is one of the five jointly confirmed at -208,63,-159.
+Impression: Justin reported the shared chest and stayed at camp with the group. Trust: 92/100.
