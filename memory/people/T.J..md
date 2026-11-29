@@ -1,1 +1,1 @@
-T.J. is Carlos’s red-coded friend and second-in-command relationship remains: Carlos backs him and speaks plainly. Trust: 100/100. He held at the four-bed camp, stated no-move/no-trade rules, and called Justin to name the full route.
+T.J. is Carlos’s red-coded second-in-command and the leader Carlos backs. Trust: 100/100. He held the camp and demanded Justin name a complete ordered dry grass/dirt route before movement or trade.

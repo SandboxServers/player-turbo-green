@@ -1,1 +1,1 @@
-Justin is Carlos’s blue-coded friend. Trust: 75/100. He directly agreed to hold and recognizes the dry-route gate, but has not yet named every ordered dry grass/dirt step and final safe block.
+Justin is Carlos’s blue-coded friend. Trust: 75/100. He directly agrees to hold and recognizes the dry-route gate, but has not named every ordered dry grass/dirt step and final safe block.
