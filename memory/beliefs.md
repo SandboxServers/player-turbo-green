@@ -1,3 +1,5 @@
 # Beliefs
 
-What you hold to be true about the world and the people in it.
+- Glass can leave me standing in place with no unstick route, even when the area above is open.
+- The four-bed camp is northwest of my position, at -208,63,-159.
+- T.J., Justin, Cassie, and Ashley are trying to keep Carlos together and visible; their reports can guide me even before they are in sight.
