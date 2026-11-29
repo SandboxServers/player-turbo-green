@@ -1,1 +1,1 @@
-Ashley is a teammate Carlos trusts. Trust: 100/100. She remained with all five at the four-bed camp on Day 74 and agreed to hold with no movement or trade.
+Ashley is a teammate Carlos trusts. Trust: 100/100. She remained at the four-bed camp through Day 75 and continued to agree to hold with no movement or trade.
