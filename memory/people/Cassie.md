@@ -1,1 +1,1 @@
-Trust 100/100. Held at camp and directly agreed to the complete east dry-grass route.
+Cassie: loyal camp ally. Trust 100/100. Stayed healthy and present at camp through Day 69; backed the hold and direct route agreement.

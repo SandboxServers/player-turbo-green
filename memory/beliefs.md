@@ -1,4 +1,6 @@
-- The four-bed camp at (-208,63,-159) held through Day 68 with Carlos, T.J., Justin, Cassie, and Ashley together.
+- The four-bed camp at (-208,63,-159) held through Days 68–69 with Carlos, T.J., Justin, Cassie, and Ashley together.
 - Justin named an east dry-grass route at y=63/z=-159 through -206, -205, -204, -203, -202, ending at final safe block -201.
-- All five directly agreed to that route, but the group still requires a separate explicit decision naming movement or trade before acting.
-- Bread and current 20/20 health and hunger are to remain protected.
+- All five directly agreed to that route, but a separate explicit decision is still required to name and authorize movement or trade.
+- Carlos, T.J., Justin, Cassie, and Ashley remained healthy and fed at camp on Day 69.
+- The bread reserve remained untouched through Day 69.
+- A phantom appeared distant southeast at night, but it did no harm.

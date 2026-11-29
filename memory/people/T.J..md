@@ -1,1 +1,1 @@
-Trust 100/100. Loyal teammate and leader; directly agreed to the east dry-grass route and holds camp without unauthorized movement or trade.
+T.J.: camp ally and team leader. Trust 100/100. Stayed with the five through Day 69 and supported the camp hold; no unauthorized move or trade.
