@@ -1,1 +1,1 @@
-Day 78 ended safely at the four-bed camp (-208,63,-160). Health 20/20, hunger 19/20, bread reserve untouched. No complete dry route, final safe block, or return plan arrived; remain at camp until one is supplied directly.
+Day 78 waking 407 held at the four-bed camp (-208,63,-160). Health 20/20, hunger 19/20, bread reserve untouched. No complete ordered dry route, final safe block, or safe return plan arrived; no movement or trade.
