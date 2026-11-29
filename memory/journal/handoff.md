@@ -1,1 +1,1 @@
-Day 75 held safely at the four-bed camp near (-208,63,-159). All five remained present. Health and hunger stayed 20/20; bread untouched; no movement or trade. No complete ordered route or final safe block and no separately named unanimous movement/trade authorization arrived.
+Day 75: hold camp at (-208,63,-159). All five present; health/hunger 20/20; bread untouched; no move or trade authorized. Await Justin’s complete ordered dry grass/dirt route and final safe block, then separate direct unanimous agreement for a named action.
