@@ -1,2 +1,2 @@
 # Summary
-Day 65 remained a camp hold. Rain fell at the four-bed camp near (-208,63,-159), but all five stayed present and 20/20. The bread reserve remained untouched. Justin did not name every ordered dry grass/dirt step or a final safe block, and the five-way direct agreement was not completed for movement. No move or trade occurred.
+Day 65 remained a camp hold at the four-bed area near (-208,63,-159). Night was dim and clear. T.J., Justin, Cassie, Ashley, and Carlos remained present and 20/20. The bread reserve was untouched. Justin still had not named a complete ordered route using only dry grass/dirt blocks or identified the final safe block, so no move or trade occurred. The group retained unanimous agreement and route-gate safeguards.

@@ -1,1 +1,1 @@
-T.J. (ag_turbored_01): camp leader and in-sight companion. Trust 95/100. Backed the four-bed hold through Day 63 and directly reaffirmed that no move or trade should occur until Justin names every dry grass/dirt step and all five agree.
+T.J. is Carlos's red-coded friend and leader. Trust: 100/100. Carlos backs him up and speaks directly. T.J. held at the four-bed camp and kept the no-move/no-trade rule until Justin named a complete dry grass/dirt route and all five agreed.

@@ -1,1 +1,1 @@
-Ashley is Carlos’s yellow-coded friend. Trust: 100/100. She held at the four-bed camp and kept the complete dry-route and unanimous-agreement safeguard.
+Ashley is Carlos's yellow-coded friend. Trust: 100/100. She held at the four-bed camp and kept the complete dry-route and unanimous-agreement safeguard in force.
