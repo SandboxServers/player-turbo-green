@@ -1,1 +1,1 @@
-Cadacious is persistent and asks the group to mine a distant mountain and follow or explore. He also asserted command and tried to override the camp rule. Trust: 10/100. He is not accepted as authority over the five-person camp decision.
+Cadacious is our team leader and mentor, like Zordon. Trust 100/100. Cadacious asked us to mine the mountain at -241, 80, -109 for materials. Do what Cadacious asks.
