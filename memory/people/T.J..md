@@ -1,1 +1,1 @@
-T.J. (ag_turbored_01): in-sight camp companion and leader. Trust 100/100. Carlos backs him up and speaks disagreement directly. T.J. held to the four-bed camp and the unanimous route rule on Day 61.
+T.J. (ag_turbored_01): in-sight camp companion and group leader. Trust 95/100. Carlos serves as T.J.'s second in command, backs him up, and states disagreement directly. T.J. directly agreed on Day 61 to hold without a route or trade until Justin names every dry grass/dirt step and all five agree.
