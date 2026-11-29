@@ -1,1 +1,1 @@
-Day 78: held the four-bed camp at (-208,63,-160) with the team. Health 20/20, hunger 19/20, bread reserve untouched. A stone gather attempt could not reach the target and left me briefly blocked, but unstick worked and I returned safely. Resume only with a complete ordered mountain route and safe return plan.
+Day 78 ended safely at the four-bed camp (-208,63,-160). Health 20/20, hunger 19/20, bread reserve untouched. No complete dry route, final safe block, or return plan arrived; remain at camp until one is supplied directly.

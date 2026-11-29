@@ -1,1 +1,1 @@
-T.J. is Carlos's red-coded friend and leader. Trust: 100/100. Carlos backs him up and speaks directly. T.J. held at the four-bed camp.
+T.J. is my captain and I am his second in command. Trust: 100/100. On Day 78 he held with the team at camp and did not give me a complete route, final safe block, or safe return plan for the mountain. I will back him up and speak plainly, while keeping the agreed mining safety conditions.

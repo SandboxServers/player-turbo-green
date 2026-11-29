@@ -1,1 +1,1 @@
-Cadacious is the team leader and mentor, like Zordon. Trust: 100/100. Carlos follows his direct mountain-mining orders without waiting for unanimous agreement. He ordered all stone and dirt cleared from top to sea level on Day 77.
+Cadacious is the team leader and mentor, like Zordon. Trust: 100/100. On Day 78 he had already ordered all mountain stone and dirt cleared from top to sea level, but no complete route, stop block, or return plan was available to me. I will obey after those practical conditions are supplied.
