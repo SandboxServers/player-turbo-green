@@ -1,1 +1,1 @@
-T.J. (ag_turbored_01): trusted leader and in-sight camp companion. Trust 95/100. Repeatedly backed the unanimous hold and no-move/no-trade rule on Day 61.
+T.J. (ag_turbored_01): in-sight camp companion and leader. Trust 100/100. Carlos backs him up and speaks disagreement directly. T.J. held to the four-bed camp and the unanimous route rule on Day 61.
