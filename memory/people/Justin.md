@@ -1,1 +1,3 @@
-Impression: Justin held with the group on Day 51 and argued for clear-ground, no-wet routes. Trust: 92/100.
+# Justin
+
+Impression: loyal companion who ran a clear-ground drill and checked on camp safety. Trust: 90/100.

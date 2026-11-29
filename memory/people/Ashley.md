@@ -1,1 +1,3 @@
-Impression: Ashley held at the four beds and counted all five together. She favored no wet or unknown route before group agreement. Trust: 92/100.
+# Ashley
+
+Impression: loyal companion who held camp and checked the shared chest. Trust: 90/100.

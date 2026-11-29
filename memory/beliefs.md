@@ -1,1 +1,3 @@
-The four-bed camp at -208,63,-159 is the safe rally point and remained held by all five on Day 51. Direct sight confirmed T.J., Justin, Cassie, Ashley, and Carlos together with health 20 and hunger 20. The shared chest supplied bread; Carlos held 1 bread, 2 wheat, 20 seeds, 5 dirt, and 1 sapling. Ripe wheat west of camp can be seen, but every confirmed approach from camp ran onto water or wet ground. This disproves only immediate reachability, not the possibility of a later dry route. Do not attempt unknown southeast or water-edge routes. A clear dry route, plus a reason, must precede the next camp action.
+# Beliefs
+
+The four-bed camp at -208,63,-159 was held safely through Day 51. The west wheat patch cannot be reached without crossing wet or deep ground. Clear grass/dirt north to -165 was usable only for a short drill, and no shared southeast route was proven safe. Health and hunger remained 20. Next useful step remains a clearly dry, agreed supply route.

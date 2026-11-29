@@ -1,1 +1,3 @@
-Impression: Cassie remained directly visible at camp and favored holding through rain or night until a clear route was chosen. Trust: 92/100.
+# Cassie
+
+Impression: loyal companion who kept watch and agreed to avoid wet routes. Trust: 90/100.

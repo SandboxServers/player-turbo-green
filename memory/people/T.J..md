@@ -1,1 +1,3 @@
-Impression: T.J. pressed a west-side wheat search but stopped on wet ground and returned the whole group to camp. He supports holding together and avoiding unsafe routes. Trust: 92/100.
+# T.J.
+
+Impression: decisive camp leader and close teammate. Trust: 90/100. He stopped unsafe western movement and held the group together.
