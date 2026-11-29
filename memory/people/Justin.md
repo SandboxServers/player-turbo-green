@@ -1,2 +1,2 @@
 - Trust: 100/100
-- Justin is the route verifier. His only confirmed east reach so far was local to x=-203,z=-159; no complete dry bearing or all-five agreement exists.
+- Justin is the route verifier and the five remain at the camp until he names a complete dry grass/dirt bearing. Day 58 brought no complete route: east glass and west wet ground remained rejected.

@@ -1,1 +1,1 @@
-Hold at four-bed camp -208,63,-159 with T.J., Justin, Cassie, and Ashley. Health/hunger 20. Night dim thunder. East glass rejected; west wet; southeast unconfirmed. No route or supply move until Justin names every dry grass/dirt step and all five agree directly.
+Day 58 held safely. Health and hunger 20/20. All five remained by the four beds; no route or supply move occurred. East glass and west wet ground remain rejected; Justin has not named a complete dry grass/dirt bearing and all five have not agreed to move.

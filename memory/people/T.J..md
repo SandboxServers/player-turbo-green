@@ -1,2 +1,2 @@
 - Trust: 100/100
-- T.J. leads the hold and directly repeats that no route or supply move begins until Justin confirms a complete dry bearing and all five agree.
+- T.J. holds with all five at the four-bed camp and directly agrees that no east, west, southeast, or supply move begins until Justin names every dry grass/dirt step and all five agree.

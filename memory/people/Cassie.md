@@ -1,2 +1,2 @@
 - Trust: 100/100
-- Cassie holds at the camp and requires Justin's exact dry bearing plus direct agreement from all five before moving.
+- Cassie held at the camp on Day 58 and required Justin's exact dry bearing plus direct agreement from all five before any movement.

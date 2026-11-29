@@ -1,2 +1,2 @@
 - Trust: 100/100
-- Ashley directly counts all five at the four-bed camp and holds until Justin names every dry step and all five agree.
+- Ashley held at the camp on Day 58 and directly counted all five while rejecting any route or supply move until unanimous agreement.
