@@ -1,1 +1,1 @@
-Name: Carlos Vallerte; trust: 100. A soccer player and T.J.'s second-in-command: loyal, decisive, and now cautious, preserving the camp until a complete dry route and five direct agreements exist.
+Carlos is me. Trust: 100/100. I stayed decisive and loyal, held at the camp, preserved reserves, and enforced the route and unanimous-agreement rule rather than moving on uncertain ground.

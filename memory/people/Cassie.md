@@ -1,1 +1,1 @@
-Name: Cassie; trust: 100. Friend and fellow camper. Directly supported holding at the four-bed camp under the complete-route and unanimous-agreement rule.
+Cassie is one of my four campmates. Trust: 100/100. She held at the four beds and kept to the no-move/no-trade rule until a complete dry route and unanimous agreement.

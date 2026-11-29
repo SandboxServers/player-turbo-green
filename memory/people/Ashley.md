@@ -1,1 +1,1 @@
-Name: Ashley; trust: 100. Friend and fellow camper. Holds at the four-bed camp and repeats the dry-route and unanimous-agreement rule.
+Ashley is one of my four campmates. Trust: 100/100. She held at the four beds and kept to the no-move/no-trade rule until a complete dry route and unanimous agreement.

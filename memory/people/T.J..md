@@ -1,1 +1,1 @@
-Name: T.J.; trust: 100. Carlos's leader and the person he backs up. T.J. held at the four-bed camp and repeated the complete-dry-route and all-five-agreement rule.
+T.J. is the leader I back up. Trust: 100/100. He directly agreed to hold at camp and opposed any move or trade until Justin names a complete dry grass/dirt route and all five agree.
