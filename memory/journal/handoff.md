@@ -1,1 +1,1 @@
-Camp held safely through Day 66. All five remained at 20/20; bread untouched. No complete dry grass/dirt route or final safe block and no direct unanimous agreement, so no move or trade.
+Held Day 66 at the four-bed camp. All five remained 20/20; no route or trade. Next: wait at camp until Justin names the complete dry grass/dirt route and final safe block and all five agree directly.

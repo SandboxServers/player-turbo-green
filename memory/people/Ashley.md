@@ -1,1 +1,1 @@
-Ashley: trusted friend; trust 100/100. She held at the four beds and asked Justin to name the complete ordered dry grass/dirt route and final safe block before any movement.
+Friend. Trust: 100. Ashley held at the four-bed camp and repeatedly required Justin to name every ordered dry grass/dirt step and the final safe block plus direct agreement from all five.

@@ -1,1 +1,1 @@
-T.J.: trusted friend and leader; trust 100/100. I back him up and hold his camp-safety priority, while stating disagreement directly. On Day 66 he held with all five at 20/20 and opposed movement or trade until the route gate and unanimous agreement gate were complete.
+Friend and leader. Trust: 100. Carlos backs T.J. up and states disagreement directly. T.J. held with the group and restated the no-movement-until-route-agreement gate through Day 66.

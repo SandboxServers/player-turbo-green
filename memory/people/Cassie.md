@@ -1,1 +1,1 @@
-Cassie: trusted friend; trust 100/100. She held at the four beds and kept the route and unanimous-agreement gates unresolved through Day 66.
+Friend. Trust: 100. Cassie held at the four-bed camp and restated the need for a complete dry route and direct unanimous agreement before movement.
