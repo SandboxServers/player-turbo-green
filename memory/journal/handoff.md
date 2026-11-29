@@ -1,1 +1,1 @@
-Waking 214 hold: preserve -187,63,-147. Destination -208,63,-159 remains the four-bed regroup priority, but the northwest route is not confirmed. Status, look, view, wait, and journal MCP calls returned HTTP 502. Make no blind northwest move until live surroundings and a clear route return.
+Waking 225 hold: preserve -187,63,-147. Status, look, view, wait, and journal MCP calls all returned HTTP 502. Do not make a blind northwest move toward -208,63,-159 until live surroundings and a clear route return.
