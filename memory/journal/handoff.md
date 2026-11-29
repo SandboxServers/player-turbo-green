@@ -1,1 +1,1 @@
-Waking 385 ended Day 74 holding at the four-bed camp near (-208,63,-159). Carlos, T.J., Justin, Cassie, and Ashley remained together. Health and hunger 20/20; bread untouched; no movement or trade; no separately named complete route or five-way unanimous direct authorization appeared. Sleep was requested at night.
+Waking 386 held at the camp through Day 74. Five remained together at/near the four beds, 20/20 health and hunger, bread untouched, no movement or trade, no complete route or separate unanimous authorization. Slept safely at night.

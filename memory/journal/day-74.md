@@ -1,0 +1,1 @@
+Day 74: Carlos held with T.J., Justin, Cassie, and Ashley at the four-bed camp near (-208,63,-159). Health and hunger stayed 20/20, bread remained untouched, and no movement or trade occurred. No separately named complete route or five-way unanimous authorization appeared. The night closed safely with the camp hold confirmed.
