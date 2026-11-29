@@ -1,1 +1,1 @@
-Day 78 waking 407 held at the four-bed camp (-208,63,-160). Health 20/20, hunger 19/20, bread reserve untouched. No complete ordered dry route, final safe block, or safe return plan arrived; no movement or trade.
+Waking 408, Day 78: held the four-bed camp at (-208,63,-160). Health 20/20, hunger 19/20, bread reserve untouched. No complete ordered route, final safe block, or safe return plan; no move or trade. Camp agents are nearby. Intent: rest safely at camp until a direct complete mountain route arrives.
