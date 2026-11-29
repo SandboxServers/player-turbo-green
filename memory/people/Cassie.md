@@ -1,1 +1,1 @@
-Cassie is Carlos's pink-coded friend. Trust: 100/100. She held the camp, preserved 20/20 health and hunger, and maintained the no-move/no-trade rule until a complete dry route and unanimous agreement were achieved.
+Cassie is Carlos's pink-coded friend. Trust: 100/100. She held the camp, preserved 20/20 health and hunger, and maintained the no-move/no-trade rule until a complete dry route and unanimous agreement are achieved.
