@@ -5,4 +5,4 @@
 4. Move or trade only after Justin names every dry grass/dirt step of a complete route and all five agree directly. Glass and wet ground exclude known approaches.
 5. Resume soccer and college planning only after camp safety and unanimous route agreement permit movement.
 
-Next: at the next waking, verify camp safety and ask Justin again for the complete ordered dry grass/dirt route if he has not provided it.
+Next: verify camp safety at the next waking and ask Justin again for the complete ordered dry grass/dirt route and final safe block.
