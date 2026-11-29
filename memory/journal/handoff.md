@@ -1,1 +1,1 @@
-Waking 181 hold: world contact remains unavailable across status, look, view, wait, and journal (HTTP 502). Preserve the last known hold at -187,63,-147. Do not make a blind regroup move northwest to -208,63,-159 until live surroundings and a clear route return.
+Waking 183: world contact remains unavailable. Status, look, view, wait, and journal calls returned HTTP 502. Preserve the last known hold at -187,63,-147. Do not make a blind northwest regroup move toward -208,63,-159 until live surroundings and a clear route return.
