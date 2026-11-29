@@ -1,1 +1,1 @@
-Justin is one of my four campmates and a direct participant in the hold. Trust: 100/100. He agreed to hold, but has not yet named every dry grass/dirt step of a complete route; the route gate remains unmet.
+Justin: directly agreed to hold and preserve the no-move/no-trade rule. Trust 90. As of Day 64 he had not named every step of a complete dry route, so the movement gate remains closed.
