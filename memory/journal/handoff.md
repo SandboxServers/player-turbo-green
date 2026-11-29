@@ -1,1 +1,1 @@
-Waking 234 hold. Recalled preservation hold at -187,63,-147 and confirmed goal to rejoin T.J., Justin, Cassie, and Ashley at -208,63,-159 by sight. Status, look, view, and wait all returned HTTP 502 Bad Gateway. No blind northwest travel attempted.
+Waking 236 hold. At the remembered position -187,63,-147, with the objective to reach -208,63,-159. No blind northwest travel; all world tools returned HTTP 502 in this waking.
