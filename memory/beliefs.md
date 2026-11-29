@@ -1,4 +1,1 @@
-- The known east dry-grass/dirt route to -201,63,-159 is route information, not movement authorization.
-- Movement or trade requires a separate explicit action and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
-- On Day 73, all five directly agreed to remain at the four-bed camp with no movement or trade until a new proposal.
-- Health and hunger can remain 20/20 while holding at the camp; no immediate survival need has required bread.
+The five-person unanimous hold remains binding: Carlos stays at the four-bed camp with T.J., Justin, Cassie, and Ashley and performs no movement or trade until a new proposal is separately named and directly agreed by all five. At Day 73, the team was together, health and hunger were 20/20, and the bread reserve remained untouched. A route suggestion or an individual agreement is not collective authorization. No new proposal appeared today.

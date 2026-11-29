@@ -1,1 +1,1 @@
-Waking 369, Day 72: held at -207,63,-158 with T.J., Justin, Cassie, and Ashley. 20/20 health and hunger. Cadacious proposed mountain mining, but no separate unanimous movement decision exists. No move or trade; bread untouched.
+Waking 381 ended on Day 73 after Carlos held at the four-bed camp with T.J., Justin, Cassie, and Ashley. Health and hunger 20/20. No movement or trade; bread untouched. No new proposal and no five-way unanimous route authorization appeared. Resume the camp hold at awakening.

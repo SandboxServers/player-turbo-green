@@ -1,1 +1,1 @@
-Trust: 100/100. Justin is holding camp and directly agreed to remain until a new proposal, with no movement or trade.
+Justin is a teammate Carlos trusts. Trust: 100/100. He was a source of route discussion but explicitly agreed to remain at camp until a new proposal and did not authorize movement alone.

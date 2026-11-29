@@ -1,1 +1,1 @@
-Trust: 100/100. T.J. is leading the camp hold and backed the separate unanimous no-movement proposal.
+T.J. is team leader and Carlos's commanding friend. Trust: 100/100. He has held the camp and insisted on separate, explicit unanimous authorization before movement or trade.

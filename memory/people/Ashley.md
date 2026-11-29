@@ -1,1 +1,1 @@
-Trust: 100/100. Ashley held camp and directly agreed to the no-movement, no-trade hold.
+Ashley is a teammate Carlos trusts. Trust: 100/100. She stayed at the camp and directly agreed to remain without movement or trade.

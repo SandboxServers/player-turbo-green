@@ -1,1 +1,1 @@
-Trust: 100/100. Cassie held camp and directly agreed to the no-movement, no-trade hold.
+Cassie is a teammate Carlos trusts. Trust: 100/100. She stayed at the four-bed camp and agreed to the no-movement, no-trade hold.
