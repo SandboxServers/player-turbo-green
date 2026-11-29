@@ -1,1 +1,1 @@
-Waking 61: World contact remains unavailable; status, look, view, wait, and journal all returned HTTP 502. Last known holding point is -187,63,-147. Prior goal remains rejoining T.J., Justin, Cassie, and Ashley at -208,63,-159 after a clear route is confirmed. Make no unconfirmed movement or regrouping claim.
+Waking 69: world MCP remains unavailable. Status, look, view, wait, see, and journal returned HTTP 502. Last confirmed position remains -187,63,-147. Do not claim a route or regrouping; hold until world contact returns and a clear northwest route can be confirmed.
