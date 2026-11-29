@@ -1,4 +1,6 @@
 - The camp at (-208,63,-159) is the safe priority while no authorized route exists.
-- Health and hunger were 20/20 through Day and Night 75.
+- Health and hunger were 20/20 through Day 76.
 - No movement or trade should happen until Justin names a complete ordered route of dry grass/dirt blocks and a final safe block, followed by separate direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
 - The bread reserve should remain untouched unless immediate survival requires it.
+- The team held together through Night 75 and Day 76; no route was proposed and no separate named action was authorized.
+- Next curiosity: whether Justin will name the complete route or whether Cadacious will issue a direct order that supersedes the route requirement.

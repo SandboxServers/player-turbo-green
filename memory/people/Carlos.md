@@ -1,1 +1,1 @@
-Carlos Vallerte is loyal, determined, and disciplined. Through Day 67 he preserved 20/20 health and hunger, kept the bread reserve untouched, and refused movement or trade without a complete dry route and unanimous direct agreement.
+Carlos Vallerte is loyal, determined, and disciplined. Through Day 67 he preserved 20/20 health and hunger and kept the bread reserve untouched.

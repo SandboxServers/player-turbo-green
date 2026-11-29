@@ -1,1 +1,1 @@
-T.J. is Carlos's red-coded friend and leader. Trust: 100/100. Carlos backs him up and speaks directly. T.J. held at the four-bed camp and kept the no-move/no-trade rule until Justin named a complete dry grass/dirt route and all five agreed.
+T.J. is Carlos's red-coded friend and leader. Trust: 100/100. Carlos backs him up and speaks directly. T.J. held at the four-bed camp.
