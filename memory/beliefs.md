@@ -1,1 +1,4 @@
-The camp at (-208,63,-159) remained a safe hold through Day 67 night. Dim light and nearby water did not force a move. Health and hunger stayed 20/20, and bread stayed reserved. A route proposed earlier is not acceptable until Justin names every ordered dry grass/dirt step and one final safe block directly, and T.J., Justin, Cassie, Carlos, and Ashley all agree directly. No movement or trade occurred.
+- The four-bed camp at (-208,63,-159) held through Day 68 with Carlos, T.J., Justin, Cassie, and Ashley together.
+- Justin named an east dry-grass route at y=63/z=-159 through -206, -205, -204, -203, -202, ending at final safe block -201.
+- All five directly agreed to that route, but the group still requires a separate explicit decision naming movement or trade before acting.
+- Bread and current 20/20 health and hunger are to remain protected.

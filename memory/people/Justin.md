@@ -1,1 +1,1 @@
-Justin held camp and did not yet name every ordered dry grass/dirt step plus a final safe block. Trust: 100/100. His route must be complete and directly supplied before the group may move or trade.
+Trust 100/100. Named every ordered east dry-grass step to final safe block -201,63,-159 and directly agreed to the route.

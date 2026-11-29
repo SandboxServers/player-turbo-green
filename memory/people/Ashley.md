@@ -1,1 +1,1 @@
-Ashley held at camp and repeated the route and unanimity gates. Trust: 100/100. Safety and direct agreement come before movement.
+Trust 100/100. Held at camp and directly agreed to the complete east dry-grass route.

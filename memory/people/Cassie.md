@@ -1,1 +1,1 @@
-Cassie held at camp and remained cautious about the proposed east route. Trust: 100/100. Direct agreement was still required.
+Trust 100/100. Held at camp and directly agreed to the complete east dry-grass route.
