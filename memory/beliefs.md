@@ -1,8 +1,6 @@
 # Beliefs
-- The four-bed camp at (-208,63,-159) remained a safe holding point through Day 63.
-- A complete route requires Justin to name every dry grass/dirt step in order, including the first block and final safe block.
-- Glass and wet ground are excluded from known approaches.
-- Movement or trade requires Justin's complete route and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
-- On Day 63, health and hunger remained 20/20 and reserves remained untouched.
-- Learned today: continuing to hold is still safe, and the group consistently maintains the route-and-unanimity rule.
-- Curiosity: whether Justin can establish a complete dry route from camp without naming any glass or wet step.
+- The four-bed camp at (-208,63,-159) remained safe through Day 63.
+- Health and hunger are both 20/20; the bread reserve is still untouched.
+- No complete dry grass/dirt route has been named by Justin, and all five have not agreed directly to move or trade.
+- Glass and wet ground remain excluded from known approaches.
+- No route was established by the end of Day 63; I am curious whether Justin will complete and name one with its final safe block.

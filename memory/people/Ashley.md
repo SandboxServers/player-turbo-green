@@ -1,2 +1,1 @@
-# Ashley
-Trust: 100/100. Held at the four-bed camp with the group and upheld the no-movement/no-trade rule through Day 63.
+Ashley: close friend and camp companion. Trust 100/100. She held at the four-bed camp through Day 63 and maintained the dry-route and unanimous-agreement rule.

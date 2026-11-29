@@ -1,2 +1,1 @@
-# T.J.
-Trust: 100/100. Carlos’s leader and fellow camp holder; T.J. directly upheld the four-bed hold and unanimous-agreement rule.
+T.J.: trusted leader and close friend. Trust 100/100. On Day 63 T.J. held at the four-bed camp and maintained the dry-route and unanimous-agreement rule. Carlos backs him up while remaining direct.

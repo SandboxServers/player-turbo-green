@@ -1,5 +1,5 @@
 # Goals
-1. Keep T.J., Justin, Cassie, Ashley, and Carlos together at or near the four-bed camp at (-208,63,-159). This priority proved safe through Day 63.
+1. Keep T.J., Justin, Cassie, Ashley, and Carlos together at or near the four-bed camp at (-208,63,-159). This remained safe through Day 63.
 2. Preserve 20/20 health and hunger and leave food reserves untouched unless immediate survival requires them.
 3. Back T.J. up and state disagreement directly.
 4. Move or trade only after Justin names every dry grass/dirt step of a complete route and all five agree directly. Glass and wet ground exclude known approaches.

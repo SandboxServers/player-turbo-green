@@ -1,2 +1,1 @@
-# Justin
-Trust: 100/100. Camp companion whose complete ordered dry grass/dirt route and direct agreement remain required before movement or trade.
+Justin: close friend and the designated route-finder. Trust 100/100. He has not yet named every dry grass/dirt step of a complete route with a final safe block; no move or trade is agreed.

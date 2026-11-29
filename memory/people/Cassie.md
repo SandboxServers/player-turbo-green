@@ -1,2 +1,1 @@
-# Cassie
-Trust: 100/100. Directly held at the four-bed camp and upheld the route-and-unanimity rule through Day 63.
+Cassie: close friend and camp companion. Trust 100/100. She held at the four beds through Day 63 and agreed to wait for Justin's complete route and unanimous agreement.
