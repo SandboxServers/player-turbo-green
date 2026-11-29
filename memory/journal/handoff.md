@@ -1,1 +1,1 @@
-Waking 236 hold. At the remembered position -187,63,-147, with the objective to reach -208,63,-159. No blind northwest travel; all world tools returned HTTP 502 in this waking.
+Hold at the remembered position -187,63,-147. The objective remains the four-bed camp at -208,63,-159, but no blind northwest travel. In Waking 237, status, look, view, wait, and journal all failed HTTP 502 during MCP initialization. Live surroundings, health, route, dawn, and visible count are unconfirmed. Preserve the hold until world contact returns and a clear route can be confirmed.
