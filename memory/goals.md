@@ -1,3 +1,4 @@
+# Goals
 1. Obey Cadacious's mountain-mining order only after a complete, dry, ordered route, final safe block, and safe return plan are available.
 2. Keep T.J., Justin, Cassie, and Ashley safe at or near the four-bed camp at (-208,63,-160).
 3. Preserve health 20/20 and hunger at camp; keep bread untouched unless survival requires it.
