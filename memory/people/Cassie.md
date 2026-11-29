@@ -1,1 +1,1 @@
-Friend. Trust: 100. Cassie held at the four-bed camp and restated the need for a complete dry route and direct unanimous agreement before movement.
+Cassie is trusted 90/100. Carlos regards her as a loyal friend and campmate who must agree directly before any route move.

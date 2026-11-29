@@ -1,1 +1,1 @@
-Friend and leader. Trust: 100. Carlos backs T.J. up and states disagreement directly. T.J. held with the group and restated the no-movement-until-route-agreement gate through Day 66.
+T.J. is trusted 90/100. Carlos regards him as the leader and backs him up at the camp, stating disagreement directly when needed.

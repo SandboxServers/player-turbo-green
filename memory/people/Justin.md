@@ -1,1 +1,1 @@
-Friend and route planner. Trust: 100 for loyalty, with route trust incomplete. Justin had not named a complete ordered dry grass/dirt route and final safe block through Day 66.
+Justin is trusted 80/100. He is still responsible for naming a complete ordered dry grass/dirt route with a final safe block. Without that and direct unanimous agreement, Carlos makes no move or trade.

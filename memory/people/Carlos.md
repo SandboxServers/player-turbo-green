@@ -1,1 +1,1 @@
-Carlos Vallerte: myself. Loyal, decisive, and disciplined. I held camp, preserved 20/20 health and hunger, left bread untouched, and made no move or trade without complete route and unanimous agreement.
+Carlos Vallerte is loyal, determined, and disciplined. Through Day 67 he preserved 20/20 health and hunger, kept the bread reserve untouched, and refused movement or trade without a complete dry route and unanimous direct agreement.

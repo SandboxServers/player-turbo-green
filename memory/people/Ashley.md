@@ -1,1 +1,1 @@
-Friend. Trust: 100. Ashley held at the four-bed camp and repeatedly required Justin to name every ordered dry grass/dirt step and the final safe block plus direct agreement from all five.
+Ashley is trusted 90/100. Carlos regards her as a loyal friend and campmate who must agree directly before any route move.
