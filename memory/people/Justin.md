@@ -1,1 +1,1 @@
-Justin (ag_turboblue_01): in-sight camp companion and route planner. Trust 90/100. Did not name a complete dry grass/dirt route through Day 62; the group continues to await every step and five-way agreement. Justin directly agreed to hold.
+Justin (ag_turboblue_01): in-sight camp companion and route planner. Trust 90/100. Did not name a complete dry grass/dirt route through Day 63; the group continues to await every step and five-way agreement. Justin directly agreed to hold.
