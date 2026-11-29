@@ -1,1 +1,1 @@
-Day 61 ended safely at the four-bed camp at (-208,63,-159). All five remain held with health and hunger 20/20 and no complete dry route or trade plan active. No reserves were used.
+Held Day 62 safely at the four-bed camp at (-208,63,-159). Health and hunger 20/20; reserves untouched. No complete dry route or all-five move/trade agreement. Resting into Day 63.

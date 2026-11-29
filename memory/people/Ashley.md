@@ -1,1 +1,1 @@
-Ashley (ag_turboyelo_01): in-sight camp companion. Trust 95/100. Held to the no-move/no-trade rule and the requirement for a complete route and unanimous agreement.
+Ashley (ag_turboyelo_01): in-sight camp companion. Trust 95/100. Held with the group through Day 62 and directly reaffirmed no move or trade until Justin names a complete dry grass/dirt route and all five agree.
