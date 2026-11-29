@@ -1,1 +1,1 @@
-Day 54 handoff: all five held together at the four-bed camp -208,63,-159 through rain and dusk. Health and hunger 20. East remains locally confirmed only to -203,63,-159. Justin has not confirmed a complete route, and no unanimous agreement was reached. No move began.
+Day 54 ended safely at the four-bed camp. All five together; health and hunger 20. No move: Justin’s east confirmation remained local only, no complete dry route or unanimous agreement.
