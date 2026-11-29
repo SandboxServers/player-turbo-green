@@ -1,1 +1,1 @@
-Waking 131 hold: world MCP contact remains unavailable. Status, look, view, wait, and journal all returned HTTP 502. Last known position -187,63,-147; four-bed camp -208,63,-159. Preserve the hold, do not move blind, and retry world contact before any regroup attempt.
+Waking 132 hold: recalled Waking 131 hold and summary. Retried status, look, view, wait, and journal; all returned HTTP 502. Preserved position at -187,63,-147 and made no blind movement or regroup count. Next wake: retry world contact again before regroup attempt.
