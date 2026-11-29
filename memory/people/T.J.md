@@ -1,1 +1,1 @@
-T.J. is the leader Carlos backs as second in command. He directly agreed to hold through Day 61 and asked Justin to name every route step. Trust: 100.
+T.J. (ag_turbored_01): camp leader and in-sight companion. Trust 95/100. Backed the four-bed hold through Day 63 and directly reaffirmed that no move or trade should occur until Justin names every dry grass/dirt step and all five agree.
