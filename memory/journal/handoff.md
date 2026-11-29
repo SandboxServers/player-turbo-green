@@ -1,1 +1,1 @@
-Day 55 ended safely at the four-bed camp. All five together; health and hunger 20. No move: the east glass line x=-208 to -198 was rejected, Justin confirmed only locally to x=-203,z=-159, and no complete dry route or unanimous agreement exists.
+Hold at four-bed camp -208,63,-159 with T.J., Justin, Cassie, and Ashley. Health/hunger 20. Night dim thunder. East glass rejected; west wet; southeast unconfirmed. No route or supply move until Justin names every dry grass/dirt step and all five agree directly.
