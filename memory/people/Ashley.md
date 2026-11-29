@@ -1,1 +1,1 @@
-Ashley is trusted 90/100. Carlos regards her as a loyal friend and campmate who must agree directly before any route move.
+Ashley held at camp and repeated the route and unanimity gates. Trust: 100/100. Safety and direct agreement come before movement.

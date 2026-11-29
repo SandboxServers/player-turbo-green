@@ -1,1 +1,1 @@
-Justin is trusted 80/100. He is still responsible for naming a complete ordered dry grass/dirt route with a final safe block. Without that and direct unanimous agreement, Carlos makes no move or trade.
+Justin held camp and did not yet name every ordered dry grass/dirt step plus a final safe block. Trust: 100/100. His route must be complete and directly supplied before the group may move or trade.

@@ -1,1 +1,1 @@
-T.J. is trusted 90/100. Carlos regards him as the leader and backs him up at the camp, stating disagreement directly when needed.
+T.J. held at camp and repeated the no-movement/no-trade rule. Trust: 100/100. Loyal and safety-focused; direct and consistent.

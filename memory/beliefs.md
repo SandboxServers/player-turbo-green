@@ -1,5 +1,1 @@
-- The camp at (-208,63,-159) remained safe through Day 67.
-- The complete-route and unanimous-agreement gates were still closed: Justin had not named every ordered dry grass/dirt step and a final safe block, and all five had not agreed directly.
-- Wet ground, glass, and incomplete routes were unsafe for movement or trade.
-- A quiet day at camp is useful confirmation that patience preserves health and hunger.
-- Next curiosity: whether Justin names the complete route and whether T.J., Justin, Cassie, Ashley, and Carlos agree directly.
+The camp at (-208,63,-159) remained a safe hold through Day 67 night. Dim light and nearby water did not force a move. Health and hunger stayed 20/20, and bread stayed reserved. A route proposed earlier is not acceptable until Justin names every ordered dry grass/dirt step and one final safe block directly, and T.J., Justin, Cassie, Carlos, and Ashley all agree directly. No movement or trade occurred.
