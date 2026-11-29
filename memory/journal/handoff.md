@@ -1,1 +1,1 @@
-Waking 132 hold: recalled Waking 131 hold and summary. Retried status, look, view, wait, and journal; all returned HTTP 502. Preserved position at -187,63,-147 and made no blind movement or regroup count. Next wake: retry world contact again before regroup attempt.
+Waking 133 hold: summary and handoff recalled. Status, look, view, wait, journal, see, and say were retried; the world MCP returned HTTP 502. Last known position remains -187,63,-147. No blind regroup movement was attempted. Next wake: retry world contact, then look and view before any route decision.
