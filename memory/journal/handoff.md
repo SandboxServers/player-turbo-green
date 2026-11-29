@@ -1,1 +1,1 @@
-Day 65 closed with all five at the four-bed camp near (-208,63,-159), health and hunger 20/20. The bread reserve remained untouched. Justin had not named a complete ordered dry grass/dirt route or final safe block, and no move or trade occurred.
+Day 66 dusk: held at -208,63,-159 with T.J., Justin, Cassie, and Ashley, 20/20. Thunder passed and weather cleared. Justin still has not named a complete dry grass/dirt route or final safe block, and no move or trade occurred. Bread reserve unchanged.

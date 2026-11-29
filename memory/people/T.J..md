@@ -1,1 +1,1 @@
-T.J. is Carlos’s red-coded second-in-command and the leader Carlos backs. Trust: 100/100. He held the camp and demanded Justin name a complete ordered dry grass/dirt route before movement or trade.
+T.J. led the camp hold; I back him up and agree on keeping the four beds secure. Trust: 100/100.

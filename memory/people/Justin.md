@@ -1,1 +1,1 @@
-Justin is Carlos's blue-coded friend. Trust: 75/100. He directly agreed to hold and restated the dry-route gate, but by the end of Day 65 had still not named every ordered dry grass/dirt step and final safe block.
+Justin held at camp but had still not named a complete ordered dry grass/dirt route or final safe block by Day 66. Trust: 100/100, with the route gate unresolved.
