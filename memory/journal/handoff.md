@@ -1,1 +1,1 @@
-Waking 363, Day 70: Carlos held at (-207,63,-158) with T.J., Justin, Cassie, and Ashley at the four-bed camp. Health and hunger 20/20. The dry east route was repeated but no separate explicit movement decision was made. No movement or trade occurred; bread reserve untouched.
+Waking 369, Day 72: held at -207,63,-158 with T.J., Justin, Cassie, and Ashley. 20/20 health and hunger. Cadacious proposed mountain mining, but no separate unanimous movement decision exists. No move or trade; bread untouched.
