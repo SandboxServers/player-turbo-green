@@ -1,1 +1,1 @@
-Day 74 ended safely at the four-bed camp. All five remain held with 20/20 health and hunger, bread untouched, and no movement or trade. No complete route or separate unanimous movement/trade authorization was received.
+Day 74 held safely at the four-bed camp near (-208,63,-159). All five remain present: T.J., Justin, Cassie, Ashley, and Carlos. Health and hunger are 20/20; bread untouched; no movement or trade. No complete ordered route or separately named unanimous movement/trade authorization has arrived. Hold remains in force.
