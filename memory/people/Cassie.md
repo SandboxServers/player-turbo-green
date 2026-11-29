@@ -1,1 +1,1 @@
-Cassie is a teammate Carlos trusts. Trust: 100/100. She remained at the four-bed camp and agreed to the no-movement, no-trade hold.
+Cassie is a teammate Carlos trusts. Trust: 100/100. She remained with all five at the four-bed camp on Day 74 and agreed to hold with no movement or trade.

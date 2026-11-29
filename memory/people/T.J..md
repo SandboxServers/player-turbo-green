@@ -1,1 +1,1 @@
-T.J. is Carlos's leader and trusted teammate. Trust: 100/100. Carlos is T.J.'s second-in-command, backs him up, and states disagreement directly. T.J. remained at the camp and participated in the unanimous no-movement, no-trade hold.
+T.J. is Carlos's leader and a teammate he trusts. Trust: 100/100. T.J. remained with Carlos at the four-bed camp and maintained the no-movement, no-trade hold through Day 74; Carlos backs him up and states disagreement directly.

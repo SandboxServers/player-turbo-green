@@ -1,1 +1,1 @@
-Justin is a teammate Carlos trusts. Trust: 100/100. He remained at the camp and agreed to the no-movement, no-trade hold without authorizing a route alone.
+Justin is a teammate Carlos trusts. Trust: 100/100. On Day 74 Justin remained at the four-bed camp and held to the rule that no movement or trade occurs until he names a complete route and all five agree directly.

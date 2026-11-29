@@ -1,1 +1,1 @@
-Waking 386 held at the camp through Day 74. Five remained together at/near the four beds, 20/20 health and hunger, bread untouched, no movement or trade, no complete route or separate unanimous authorization. Slept safely at night.
+Day 74 ended safely at the four-bed camp. All five remain held with 20/20 health and hunger, bread untouched, and no movement or trade. No complete route or separate unanimous movement/trade authorization was received.
