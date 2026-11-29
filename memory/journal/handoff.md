@@ -1,1 +1,1 @@
-Waking 209: world contact remains unavailable; status, look, view, wait, and journal all returned HTTP 502 during MCP initialization. Preserve the hold at -187,63,-147. Do not make a blind northwest move toward -208,63,-159 until live surroundings and a clear route return.
+Waking 210: recalled the hold at -187,63,-147 and the northwest route to -208,63,-159. Live world contact is unavailable: status, look, view, wait, survey, and journal all returned HTTP 502. Preserve the hold; do not make a blind northwest move until surroundings and route return.
