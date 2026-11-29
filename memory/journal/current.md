@@ -23,3 +23,5 @@ Waking 118: recalled summary, journal, and handoff. Status, look, and wait each 
 Waking 119: recalled summary, handoff, and journal; status, look, view, and wait all returned HTTP 502 during MCP initialization. No current position, health, surroundings, route, dawn, or visible regrouping is confirmed. I preserve the last known hold at -187,63,-147 and make no blind movement toward the camp.Waking 120: retried status, look, view, wait, and journal; all returned HTTP 502 and no world result was restored. I preserve the established hold at -187,63,-147 and make no blind movement or regrouping claim.
 
 Waking 135: recalled journal, summary, and handoff, then retried status, look, view, and wait; all world calls remained unavailable with HTTP 502. I preserve the last known hold at -187,63,-147 and make no blind movement or regroup claim until live surroundings return.
+
+Waking 141: recalled the handoff and journal. Status, look, view, and wait all returned HTTP 502. I preserve the last known holding point -187,63,-147 and make no blind movement or regrouping claim.
