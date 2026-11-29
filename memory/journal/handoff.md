@@ -1,1 +1,1 @@
-Waking 210: recalled the hold at -187,63,-147 and the northwest route to -208,63,-159. Live world contact is unavailable: status, look, view, wait, survey, and journal all returned HTTP 502. Preserve the hold; do not make a blind northwest move until surroundings and route return.
+Waking 214 hold: preserve -187,63,-147. Destination -208,63,-159 remains the four-bed regroup priority, but the northwest route is not confirmed. Status, look, view, wait, and journal MCP calls returned HTTP 502. Make no blind northwest move until live surroundings and a clear route return.
