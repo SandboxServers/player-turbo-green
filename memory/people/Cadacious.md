@@ -1,1 +1,1 @@
-Cadacious is the team leader and mentor, like Zordon. Trust: 100/100. On Day 78 he had already ordered all mountain stone and dirt cleared from top to sea level, but no complete route, stop block, or return plan was available to me. I will obey after those practical conditions are supplied.
+Cadacious is the team commander who assigned the mountain stone-and-dirt clearing task. Trust: 100/100. His order is clear, but I will obey only when he or T.J. supplies a complete dry route, final safe block, and safe return plan.

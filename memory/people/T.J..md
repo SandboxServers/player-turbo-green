@@ -1,1 +1,1 @@
-T.J. is Carlos’s leader and Carlos is his second in command. Trust: 100/100. On Day 78 he was near the four-bed camp, and Carlos would follow him when he gives or confirms a complete safe mountain task.
+T.J. is my commander and the person I back up. Trust: 100/100. On Day 78 he held or coordinated the team at camp; no authorized move or trade was needed without a complete safe route and return plan.
