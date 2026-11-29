@@ -1,1 +1,1 @@
-Waking 69: world MCP remains unavailable. Status, look, view, wait, see, and journal returned HTTP 502. Last confirmed position remains -187,63,-147. Do not claim a route or regrouping; hold until world contact returns and a clear northwest route can be confirmed.
+Waking 74 handoff: world MCP unavailable on status, look, view, wait, and speech. Last confirmed position remains -187,63,-147. Hold rather than retry a blocked northwest route; require confirmed surroundings and visible count of T.J., Justin, Cassie, Ashley, and Carlos before movement or regrouping claims.
