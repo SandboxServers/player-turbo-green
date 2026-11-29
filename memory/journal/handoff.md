@@ -1,0 +1,1 @@
+Trapped on glass at -187,63,-147. Unstick found no exit. Health steady; no friend in sight; four-bed camp remains west/northwest at -208,63,-159. Team voices indicate eastward help may arrive.
