@@ -1,2 +1,3 @@
-- Trust: not directly confirmed by sight today
-- Reported with Cassie and T.J. near the four-bed camp.
+- Trust: 85/100
+- Justin was visible in the camp alongside Carlos on day 49.
+- He is one of the five jointly confirmed at -208,63,-159.

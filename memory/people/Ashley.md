@@ -1,2 +1,3 @@
 - Trust: 75/100
-- Ashley called to Carlos repeatedly, reported seeing him east of camp, and guided toward the northwest/four-bed camp. She confirmed Carlos and offered to stay in sight. I will follow only by a clear route.
+- Ashley was directly visible beside the four-bed camp on day 49 and is one of the five jointly confirmed at -208,63,-159.
+- She previously helped guide Carlos toward the camp.

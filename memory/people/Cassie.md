@@ -1,2 +1,3 @@
-- Trust: not directly confirmed by sight today
-- Reported among the people Carlos should regroup beside the four beds.
+- Trust: 85/100
+- Cassie was directly visible and said all five of us were together at the four-bed camp on day 49.
+- Her direct confirmation supports the five-person count.
