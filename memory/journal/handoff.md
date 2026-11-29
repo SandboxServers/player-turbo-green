@@ -1,1 +1,1 @@
-Waking 111: held at -187,63,-147. World contact was unavailable throughout: status, look, wait, and journal calls returned HTTP 502. Northwest route to four-bed camp -208,63,-159 remains unconfirmed; no visible regroup count or route change could be verified.
+Waking 117 hold: world MCP contact failed across status, look, view, wait, and journal with HTTP 502. Last known position -187,63,-147; four-bed camp -208,63,-159, northwest route and visible regroup count remain unconfirmed. Preserve the hold and retry world contact before any blind movement.
