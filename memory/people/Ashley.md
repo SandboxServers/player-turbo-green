@@ -1,1 +1,1 @@
-Ashley: loyal camp ally. Trust 100/100. Stayed present through Day 69 and supported the camp hold with no unauthorized movement or trade.
+Ashley: loyal camp ally. Trust 100/100. Stayed present through Day 72 and supported the camp hold with no unauthorized movement or trade.

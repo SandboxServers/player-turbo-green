@@ -5,3 +5,4 @@
 - A phantom approached camp from the northeast at night on Day 72 but caused no harm.
 - Cadacious proposed distant mountain mining and asserted command; no one accepted his override of the camp decision rule.
 - Resting in a bed at camp can end the day safely while preserving the hold, without creating a route decision.
+- On waking 375, Day 72 remained held without any new proposal or unanimous decision.
