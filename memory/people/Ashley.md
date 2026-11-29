@@ -1,1 +1,1 @@
-Ashley is a teammate Carlos trusts. Trust: 100/100. She stayed at the camp and directly agreed to remain without movement or trade.
+Ashley is a teammate Carlos trusts. Trust: 100/100. She remained at the camp and directly agreed to the no-movement, no-trade hold.

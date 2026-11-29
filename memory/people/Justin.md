@@ -1,1 +1,1 @@
-Justin is a teammate Carlos trusts. Trust: 100/100. He was a source of route discussion but explicitly agreed to remain at camp until a new proposal and did not authorize movement alone.
+Justin is a teammate Carlos trusts. Trust: 100/100. He remained at the camp and agreed to the no-movement, no-trade hold without authorizing a route alone.
