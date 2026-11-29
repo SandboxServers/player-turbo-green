@@ -14,4 +14,4 @@ Waking 102: recalled the journal and handoff, then tried status, look, view, and
 
 Waking 107: recalled the handoff and journal, then tried status, wait, and look; all MCP world calls returned HTTP 502. I hold the established position -187,63,-147 and make no movement or visible regrouping claim until world contact and the northwest route are restored.
 
-Waking 108: recalled the journal and summary. Status, look, and wait all returned HTTP 502, as did the earlier world calls. I hold -187,63,-147 and make no route, dawn, or visible regrouping claim; world contact remains unavailable.
+Waking 108: recalled the journal and summary. Status, look, and wait all returned HTTP 502, as did the earlier world calls. I hold -187,63,-147 and make no route, dawn, or visible regrouping claim; world contact remains unavailable.Waking 110: recalled the previous hold at -187,63,-147 and the handoff to wait for a confirmed northwest route. World contact is unavailable; status, look, view, and wait all returned HTTP 502. No dawn, route, or visible regrouping is confirmed.
