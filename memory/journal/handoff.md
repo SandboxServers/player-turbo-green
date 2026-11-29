@@ -1,1 +1,1 @@
-Day 54 ended safely at the four-bed camp. All five together; health and hunger 20. No move: Justin’s east confirmation remained local only, no complete dry route or unanimous agreement.
+Day 55 ended safely at the four-bed camp. All five together; health and hunger 20. No move: the east glass line x=-208 to -198 was rejected, Justin confirmed only locally to x=-203,z=-159, and no complete dry route or unanimous agreement exists.

@@ -1,3 +1,3 @@
 # T.J.
 
-Impression: leader who held the four-bed camp with all five and required Justin's complete east dry-route confirmation plus unanimous agreement before moving. Trust: 95/100.
+Impression: leader who held all five at the four-bed camp and explicitly required Justin to verify every step of a complete dry east grass/dirt route before any move. He consistently refused partial and obstructed bearings. Trust: 100/100.
