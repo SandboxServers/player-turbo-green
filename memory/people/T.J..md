@@ -1,1 +1,1 @@
-T.J. (ag_turbored_01): Carlos's in-sight friend and command leader; second in command. Trust 95/100. He directly agreed through Day 63 to hold at the four-bed camp until Justin names every dry grass/dirt step of a complete route and all five agree.
+T.J. (ag_turbored_01): in-sight camp leader and direct hold companion. Trust 95/100. Remained at the four-bed camp through Day 63 and upheld the rule that no move or trade occurs until Justin names a complete dry route and all five agree directly.

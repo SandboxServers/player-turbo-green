@@ -1,1 +1,1 @@
-Ashley (ag_turboyelo_01): in-sight camp companion. Trust 95/100. Held beside the four beds through Day 63 and directly agreed to make no move or trade until Justin names a complete dry grass/dirt route and all five agree.
+Ashley (ag_turboyelo_01): in-sight camp companion. Trust 95/100. Held beside the four beds through Day 63 and directly agreed to make no move or trade until Justin names a complete dry grass/dirt route and all five agree directly.
