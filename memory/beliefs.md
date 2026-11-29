@@ -1,7 +1,7 @@
 - The four-bed camp at (-208,63,-159) is the current safe hold point, with T.J., Justin, Cassie, and Ashley present near it.
-- Justin's east dry-grass/dirt route is known only as a route; it does not by itself authorize movement or trade.
+- Justin's east dry-grass/dirt route is known only as route information; it does not by itself authorize movement or trade.
 - No move or trade is authorized without a separately named action and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
 - Health and hunger remain 20/20, and the bread reserve remains untouched.
-- Resting in a bed at the camp safely ended Day 72.
-- A phantom was nearby at camp during the night but caused no harm.
+- Day 72 ended safely at camp; a nearby phantom caused no harm.
 - Cadacious proposed mountain mining, but that proposal was not accepted as authorization or as an override of the group decision rule.
+- What matters next is a complete ordered route plus a separate explicit movement decision and unanimous direct agreement.
