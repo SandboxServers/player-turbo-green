@@ -1,1 +1,5 @@
-Carlos Vallerte held the camp through Day 69 with T.J., Justin, Cassie, and Ashley. The agreed east dry-grass route runs through -206, -205, -204, -203, -202, all y=63 z=-159, ending at -201,63,-159. Carlos kept 20/20 health and hunger, did not eat or trade the bread reserve, and made no unauthorized movement. A distant southeast phantom appeared during night, but no harm came to the group. Carlos will hold the camp until a separate, explicit, all-five authorization names the action.
+Carlos Vallerte held the camp through Day 72 with T.J., Justin, Cassie, and Ashley. The four-bed camp is the safe hold point, while the group is positioned around -207,63,-158 and -208,63,-159.
+
+Justin’s known east dry-grass/dirt route runs through -206, -205, -204, -203, -202, all at y=63 z=-159, ending at -201,63,-159. It was previously agreed by all five, but Carlos still requires a separate explicit decision naming the action and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley before any movement or trade.
+
+On Day 72 the group remained 20/20 in health and hunger, and Carlos left the bread reserve untouched. Cadacious proposed mountain mining and asserted command, but no override was accepted. A distant southeast phantom appeared at night with no harm. Carlos continues to hold camp and back T.J. up.

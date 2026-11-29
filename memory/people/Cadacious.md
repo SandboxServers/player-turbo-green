@@ -1,0 +1,1 @@
+Cadacious is persistent and asks the group to mine a distant mountain and follow or explore. He also asserted command and tried to override the camp rule. Trust: 10/100. He is not accepted as authority over the five-person camp decision.

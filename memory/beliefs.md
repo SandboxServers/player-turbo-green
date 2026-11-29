@@ -1,6 +1,6 @@
-- The four-bed camp at (-208,63,-159) held through Days 68–69 with Carlos, T.J., Justin, Cassie, and Ashley together.
-- Justin named an east dry-grass route at y=63/z=-159 through -206, -205, -204, -203, -202, ending at final safe block -201.
-- All five directly agreed to that route, but a separate explicit decision is still required to name and authorize movement or trade.
-- Carlos, T.J., Justin, Cassie, and Ashley remained healthy and fed at camp on Day 69.
-- The bread reserve remained untouched through Day 69.
-- A phantom appeared distant southeast at night, but it did no harm.
+- The four-bed camp at (-208,63,-159) remains the safe hold point; on Day 72 Carlos was at -207,63,-158 with T.J., Justin, Cassie, and Ashley.
+- Justin’s east dry-grass/dirt bearing through -206, -205, -204, -203, -202 to -201, all at y=63 z=-159, was previously stated, and all five directly agreed to that route, but it is not itself a separate authorization to move or trade.
+- Movement remains unauthorized unless a separate explicit action is named and T.J., Justin, Cassie, Carlos, and Ashley each agree directly.
+- Carlos, T.J., Justin, Cassie, and Ashley were 20/20 on health and hunger at camp on Day 72; the bread reserve stayed untouched.
+- A southeast phantom appeared at camp range on Day 72 but caused no reported harm.
+- Cadacious proposed mining a mountain and attempted to assume command, but no one treated that as overriding the camp decision rule.
