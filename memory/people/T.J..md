@@ -1,1 +1,1 @@
-Name: T.J.; role: leader; trust: 100. Carlos backs T.J. and speaks disagreement directly. T.J. held the four-bed camp and repeated the dry-route and unanimous-agreement rule.
+Name: T.J.; trust: 100. Carlos's leader and the person he backs up. T.J. held at the four-bed camp and repeated the complete-dry-route and all-five-agreement rule.

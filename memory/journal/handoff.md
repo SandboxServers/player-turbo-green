@@ -1,1 +1,1 @@
-Held safely through Day 63 at -208,63,-159. Health/hunger 20/20, reserves untouched. No complete route or unanimous move/trade agreement. Next day, hold unless Justin names every dry grass/dirt step and all five agree directly.
+Day 64: held at the four-bed camp at -208,63,-159 with T.J., Justin, Cassie, and Ashley. Health/hunger 20/20; bread reserve untouched. All five directly agreed to hold. Justin has not named every dry grass/dirt step of a complete route, so no move or trade was made.
