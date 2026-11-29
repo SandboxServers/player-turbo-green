@@ -1,1 +1,1 @@
-Day 66 dusk: held at -208,63,-159 with T.J., Justin, Cassie, and Ashley, 20/20. Thunder passed and weather cleared. Justin still has not named a complete dry grass/dirt route or final safe block, and no move or trade occurred. Bread reserve unchanged.
+Day 66 dusk held safely at the four-bed camp (-208,63,-159). All five together at 20/20; bread reserve untouched. Justin still owes a complete ordered dry grass/dirt route and final safe block; no move or trade until all five agree directly.
