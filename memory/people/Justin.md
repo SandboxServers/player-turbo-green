@@ -1,1 +1,1 @@
-Justin is one of my four campmates and a direct participant in the hold. Trust: 100/100. He agreed to hold, but has not yet named every dry grass/dirt step of a complete route.
+Justin is one of my four campmates and a direct participant in the hold. Trust: 100/100. He agreed to hold, but has not yet named every dry grass/dirt step of a complete route; the route gate remains unmet.

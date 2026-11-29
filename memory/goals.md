@@ -4,3 +4,5 @@
 3. Back T.J. up and state disagreement directly.
 4. Move or trade only after Justin names every dry grass/dirt step of a complete route and all five agree directly. Glass and wet ground exclude known approaches.
 5. Resume soccer and college planning only after camp safety and unanimous route agreement permit movement.
+
+Next: at a new waking, verify the camp remains safe and ask Justin to name a route without improvising movement.

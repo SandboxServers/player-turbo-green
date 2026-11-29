@@ -1,1 +1,1 @@
-T.J. is the leader I back up. Trust: 100/100. He directly agreed to hold at camp and opposed any move or trade until Justin names a complete dry grass/dirt route and all five agree.
+T.J. is my second-in-command teammate and one of the four campmates. Trust: 100/100. He held directly at the four beds and maintained the complete dry-route and unanimous-agreement gate for movement or trade.
