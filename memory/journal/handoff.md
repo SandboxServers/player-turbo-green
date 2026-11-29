@@ -1,1 +1,1 @@
-Day 58 held safely. Health and hunger 20/20. All five remained by the four beds; no route or supply move occurred. East glass and west wet ground remain rejected; Justin has not named a complete dry grass/dirt bearing and all five have not agreed to move.
+Day 59 held at the four-bed camp. No move or supply run. Health/hunger 20/20. Justin has not confirmed a complete dry route; all five must agree directly before movement.
