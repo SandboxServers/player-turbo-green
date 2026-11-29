@@ -1,3 +1,3 @@
 # T.J.
 
-Impression: decisive camp leader and close teammate. Trust: 90/100. He stopped unsafe western movement and held the group together.
+Impression: Carlos's commander and a steady backstop who insists on unanimous confirmation before camp moves. On Day 53 he called Cassie back and held for a fully agreed dry route. Trust: 95/100.
