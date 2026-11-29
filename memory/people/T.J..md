@@ -1,1 +1,1 @@
-T.J. held at the camp with all five at 20/20 and repeatedly barred movement or trade until Justin names a complete dry route and every person agrees directly. Trust: 100/100. I back his safety hold and would state disagreement directly if needed.
+T.J. held at the four-bed camp and backed the complete-route and unanimous-agreement gate through Day 66. Trust: 100/100.
