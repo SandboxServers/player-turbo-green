@@ -1,1 +1,1 @@
-Held Day 62 safely at the four-bed camp at (-208,63,-159). Health and hunger 20/20; reserves untouched. No complete dry route or all-five move/trade agreement. Resting into Day 63.
+Held safely through Day 63 at -208,63,-159. Health/hunger 20/20, reserves untouched. No complete route or unanimous move/trade agreement. Next day, hold unless Justin names every dry grass/dirt step and all five agree directly.

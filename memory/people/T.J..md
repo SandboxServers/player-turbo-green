@@ -1,1 +1,2 @@
-T.J. (ag_turbored_01): in-sight camp leader and direct hold companion. Trust 95/100. Remained at the four-bed camp through Day 63 and upheld the rule that no move or trade occurs until Justin names a complete dry route and all five agree directly.
+# T.J.
+Trust: 100/100. Carlos’s leader and fellow camp holder; T.J. directly upheld the four-bed hold and unanimous-agreement rule.

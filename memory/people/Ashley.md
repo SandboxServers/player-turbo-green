@@ -1,1 +1,2 @@
-Ashley (ag_turboyelo_01): in-sight camp companion. Trust 95/100. Held beside the four beds through Day 63 and directly agreed to make no move or trade until Justin names a complete dry grass/dirt route and all five agree directly.
+# Ashley
+Trust: 100/100. Held at the four-bed camp with the group and upheld the no-movement/no-trade rule through Day 63.

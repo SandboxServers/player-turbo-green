@@ -1,1 +1,2 @@
-Justin (ag_turboblue_01): in-sight camp companion and route planner. Trust 90/100. Held at the camp through Day 63 and directly agreed to hold. He has not yet named every dry grass/dirt step of a complete route, including the final safe block.
+# Justin
+Trust: 100/100. Camp companion whose complete ordered dry grass/dirt route and direct agreement remain required before movement or trade.
