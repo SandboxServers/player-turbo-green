@@ -1,1 +1,1 @@
-Waking 91: hold at -187,63,-147 until world contact restores and the northwest route to the four-bed camp at -208,63,-159 is confirmed. Do not claim dawn or visible regrouping; visible count remains required for T.J., Justin, Cassie, Ashley, and Carlos.
+Waking 111: held at -187,63,-147. World contact was unavailable throughout: status, look, wait, and journal calls returned HTTP 502. Northwest route to four-bed camp -208,63,-159 remains unconfirmed; no visible regroup count or route change could be verified.
