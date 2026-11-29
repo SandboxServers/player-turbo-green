@@ -1,1 +1,1 @@
-T.J. held at the four-bed camp and backed the complete-route and unanimous-agreement gate through Day 66. Trust: 100/100.
+T.J.: trusted ally and leader; trust 100/100. He held at the four-bed camp and repeated that no move or trade should occur until Justin gives the complete dry route and final safe block and all five agree.

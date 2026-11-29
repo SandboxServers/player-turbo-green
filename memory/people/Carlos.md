@@ -1,1 +1,1 @@
-Carlos is me. Trust: 100/100. I stayed decisive and loyal, held at the camp, preserved reserves, and enforced the route and unanimous-agreement rule rather than moving on uncertain ground.
+Carlos Vallerte: myself. Loyal, decisive, and disciplined. I held camp, preserved 20/20 health and hunger, left bread untouched, and made no move or trade without complete route and unanimous agreement.

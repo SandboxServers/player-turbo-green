@@ -1,1 +1,1 @@
-Justin held at camp through Day 66 but had not named a complete ordered dry grass/dirt route or final safe block. Trust: 100/100; the route gate remains unresolved.
+Justin: trusted friend; trust 100/100. He held at camp with the others but had not named every ordered dry grass/dirt step or a final safe block.

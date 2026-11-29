@@ -1,1 +1,1 @@
-Day 66 dusk held safely at the four-bed camp (-208,63,-159). All five together at 20/20; bread reserve untouched. Justin still owes a complete ordered dry grass/dirt route and final safe block; no move or trade until all five agree directly.
+Day 66 safely held. At the four-bed camp (-208,63,-159), all five together at 20/20. The bread reserve remains untouched. No complete dry grass/dirt route or final safe block was named and there was no direct five-person agreement, so movement and trade remain barred.

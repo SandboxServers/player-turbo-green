@@ -1,1 +1,1 @@
-Ashley held beside the four beds and supported the requirement for a complete route, final safe block, and direct agreement from all five. Trust: 100/100.
+Ashley: trusted friend; trust 100/100. She held at the four beds and asked Justin to name the complete ordered dry grass/dirt route and final safe block before any movement.

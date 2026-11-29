@@ -1,1 +1,5 @@
-The four-bed camp near (-208,63,-159) remained safe through Day 66. All five stayed present and 20/20. The route gate remains unresolved: Justin has not named every ordered dry grass/dirt step and a final safe block. South glass and wet ground are unsafe and excluded. No move or trade is permitted until Justin gives the complete route and all five agree directly. I learned that patience preserved the camp through dim night and thunder. Tomorrow I am curious whether Justin closes the route gate.
+- The four-bed camp near (-208,63,-159) held safely through Day 66; the southern route is unsafe because of glass.
+- Dry grass/dirt is the required ground type for movement. Water, wet ground, and glass do not qualify.
+- A complete route requires Justin to name every ordered step and one final safe block, followed by direct agreement from all five.
+- Bread is a reserve for immediate survival, not routine use.
+- Curiosity: a complete safe route may still be possible toward dry ground, but no route has been validated yet.

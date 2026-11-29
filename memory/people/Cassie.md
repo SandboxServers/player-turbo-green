@@ -1,1 +1,1 @@
-Cassie held beside the four beds and supported the complete-route and direct five-way-agreement gate. Trust: 100/100.
+Cassie: trusted friend; trust 100/100. She held at the four beds and kept the route and unanimous-agreement gates unresolved.

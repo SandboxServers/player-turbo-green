@@ -1,0 +1,1 @@
+Day 66 ended safely at the four-bed camp near (-208,63,-159). T.J., Justin, Cassie, Ashley, and Carlos remained together with 20/20 health and hunger. The camp and bread reserve held. Justin had not yet supplied a complete ordered dry grass/dirt route or final safe block, and all five had not directly agreed, so Carlos made no move or trade.
