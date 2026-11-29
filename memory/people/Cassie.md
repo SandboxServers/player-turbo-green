@@ -1,1 +1,1 @@
-Impression: Cassie stayed with the five at the camp and helped confirm the group count and shared bread. Trust: 92/100.
+Impression: Cassie remained directly visible at camp and favored holding through rain or night until a clear route was chosen. Trust: 92/100.

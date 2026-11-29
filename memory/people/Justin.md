@@ -1,1 +1,1 @@
-Impression: Justin reported the shared chest and stayed at camp with the group. Trust: 92/100.
+Impression: Justin held with the group on Day 51 and argued for clear-ground, no-wet routes. Trust: 92/100.

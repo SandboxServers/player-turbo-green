@@ -1,1 +1,1 @@
-Impression: Ashley remained at the camp, counted the five together, and favored holding until a safe route was chosen. Trust: 92/100.
+Impression: Ashley held at the four beds and counted all five together. She favored no wet or unknown route before group agreement. Trust: 92/100.

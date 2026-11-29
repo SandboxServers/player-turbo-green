@@ -1,1 +1,1 @@
-Impression: T.J. is leading the camp calmly and checked the west wheat route before returning rather than pushing into wet ground. Trust: 95/100. Carlos backs him up and will speak directly if they disagree.
+Impression: T.J. pressed a west-side wheat search but stopped on wet ground and returned the whole group to camp. He supports holding together and avoiding unsafe routes. Trust: 92/100.
