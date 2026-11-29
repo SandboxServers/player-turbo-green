@@ -1,2 +1,1 @@
-- Trust: not directly confirmed by sight today
-- Reported among the people Carlos should regroup beside the four beds.
+Ashley is the teammate who called to Carlos that she sees him east of camp and wants him to stay together and move northwest toward the four-bed camp at -208,63,-159. Trust: 75/100; she is actively guiding and confirming him.

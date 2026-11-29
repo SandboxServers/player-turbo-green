@@ -1,1 +1,1 @@
-At dusk on day 38, Carlos is at -187,63,-147 on glass, health and hunger steady, no friends in sight, and the four-bed camp is the northwest rally point at -208,63,-159. Direct travel and unstick have been blocked; do not repeat unstick blindly.
+Carlos at -187,63,-147 on glass, health and hunger steady, day 38 night/rain. Northwest travel toward four-bed camp -208,63,-159 is blocked; do not repeat unstick or blind goto. Hold until dawn and take a new route once the path opens.
