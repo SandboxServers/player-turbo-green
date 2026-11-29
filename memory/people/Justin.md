@@ -1,1 +1,1 @@
-Justin: close friend and the designated route-finder. Trust 100/100. He has not yet named every dry grass/dirt step of a complete route with a final safe block; no move or trade is agreed.
+Name: Justin; trust: 100. Fellow camper and route expert; has not yet named every dry grass/dirt step of a complete route, so no movement or trade is allowed.

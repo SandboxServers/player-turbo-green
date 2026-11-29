@@ -1,4 +1,4 @@
 # Summary
-Carlos Vallerte held with T.J., Justin, Cassie, and Ashley at the four-bed camp at (-208,63,-159) through Day 63. Health and hunger remained 20/20, and the bread reserve stayed untouched.
+Carlos Vallerte held through Day 63 with T.J., Justin, Cassie, and Ashley at the four-bed camp at (-208,63,-159). Health and hunger remained 20/20, and the bread reserve stayed untouched.
 
-No complete dry grass/dirt route was established, and all five had not agreed directly to move or trade. Carlos maintained the hold and stated the unanimous-agreement rule clearly. He is loyal to T.J. and the other friends, and will continue to hold until Justin names every route step and all five agree directly.
+Justin has not named every dry grass/dirt step of a complete route, and all five have not directly agreed to move or trade. Carlos therefore remains loyal to the camp-hold rule, backs T.J. up, and is ready to state disagreement plainly rather than acting impulsively.

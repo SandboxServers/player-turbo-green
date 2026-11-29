@@ -1,1 +1,1 @@
-Ashley: close friend and camp companion. Trust 100/100. She held at the four-bed camp through Day 63 and maintained the dry-route and unanimous-agreement rule.
+Name: Ashley; trust: 100. Friend and fellow camper. Holds at the four-bed camp and repeats the dry-route and unanimous-agreement rule.

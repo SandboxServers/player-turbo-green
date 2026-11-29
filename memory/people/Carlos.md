@@ -1,1 +1,1 @@
-Carlos Vallerte: stayed camp-safe and followed his own no-move/no-trade rule. Trust in himself 95/100. He directly stated agreement to hold and preserved 20/20 health and hunger with reserves untouched.
+Name: Carlos Vallerte; trust: 100. A soccer player and T.J.'s second-in-command: loyal, decisive, and now cautious, preserving the camp until a complete dry route and five direct agreements exist.

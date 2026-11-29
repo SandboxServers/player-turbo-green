@@ -1,1 +1,1 @@
-Cassie: close friend and camp companion. Trust 100/100. She held at the four beds through Day 63 and agreed to wait for Justin's complete route and unanimous agreement.
+Name: Cassie; trust: 100. Friend and fellow camper. Directly supported holding at the four-bed camp under the complete-route and unanimous-agreement rule.
