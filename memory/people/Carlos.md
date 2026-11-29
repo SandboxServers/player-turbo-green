@@ -1,2 +1,1 @@
-- Trust: 100/100
-- Carlos holds his own line: preserve the four-bed camp, keep health and hunger 20, and move only after Justin verifies every dry step and all five agree directly.
+Carlos Vallerte: stayed camp-safe and followed his own no-move/no-trade rule. Trust in himself 95/100. He directly stated agreement to hold and preserved 20/20 health and hunger with reserves untouched.
