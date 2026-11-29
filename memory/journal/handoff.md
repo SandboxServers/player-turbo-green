@@ -1,1 +1,1 @@
-Day 51 handoff: All five at -208,63,-159 beside four beds. Health and hunger 20. Camp held through bright to dusk; no dry west wheat or safe southeast route confirmed. Inventories: Carlos has bread1, wheat2, seeds20. Next useful act is only after a clear route is agreed.
+Day 52 handoff: All five held at the four-bed camp at -208,63,-159 through daylight and night. Health and hunger 20. West ground remains wet; no dry west or southeast bearing agreed. No camp move started. Carlos inventory: bread1, oak_sapling1, dirt5, wheat2, wheat_seeds20.
