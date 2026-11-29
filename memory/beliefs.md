@@ -1,1 +1,4 @@
-The four-bed camp at (-208,63,-159) remained safe through Day 75, with all five present and health and hunger at 20/20. No authorized movement or trade occurred because there was no complete ordered dry grass/dirt route, no final safe block, and no separate direct unanimous action authorization. I learned that the camp can be held safely, but not that a route is safe; the route still needs to be named and verified step by step.
+- The camp at (-208,63,-159) is the safe priority while no authorized route exists.
+- Health and hunger were 20/20 through Day and Night 75.
+- No movement or trade should happen until Justin names a complete ordered route of dry grass/dirt blocks and a final safe block, followed by separate direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
+- The bread reserve should remain untouched unless immediate survival requires it.
