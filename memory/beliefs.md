@@ -1,3 +1,3 @@
 # Beliefs
 
-The four-bed camp at -208,63,-159 remained safe through Day 53. All five stayed alive with health and hunger at 20. East grass/dirt is confirmed only as far as -203,63,-159 and not as a complete dry route. Cassie and Ashley returned rather than continue alone. West is wet; southeast is not confirmed dry. A move requires a complete clear bearing and agreement by all five. This group is safest by holding at the camp and confirming routes together. 
+The four-bed camp at -208,63,-159 remained safe through Day 54. All five stayed alive with health and hunger at 20. East grass/dirt is confirmed only locally toward -203,63,-159, not as a complete dry route. Justin has not called the full bearing complete, and the group has not reached unanimous agreement. West is wet; southeast is unconfirmed. A move requires a complete clear dry bearing and agreement by all five. Holding at camp and confirming routes together remains safest.

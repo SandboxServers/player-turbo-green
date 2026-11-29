@@ -1,3 +1,3 @@
 # Cassie
 
-Impression: loyal companion who checked east, reached -203,63,-159, then returned to reunite after the group rejected an isolated continuation. Trust: 90/100.
+Impression: loyal companion who held at the four-bed camp, insisted on direct verification of every east step, and rejected partial surveys or isolated moves. Trust: 95/100.

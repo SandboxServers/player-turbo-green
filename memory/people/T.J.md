@@ -1,3 +1,3 @@
 # T.J.
 
-Impression: camp leader and direct companion who held all five together through Day 53 and refused unsafe west or southeast movement. He favors agreement and safety before route changes. Trust: 95/100.
+Impression: firm leader who held the full group at the four beds and required Justin to verify the complete dry east route before any move. He agrees unanimous consent is necessary. Trust: 95/100.
