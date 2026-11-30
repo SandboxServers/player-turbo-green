@@ -1,1 +1,1 @@
-Ashley is a trusted teammate. Trust: 100/100. On Day 83 she remained at or near the camp and held for a complete route or direct safe task.
+Ashley is a trusted teammate. Trust: 100/100. On Day 84 the team held together at camp under the requirement for a complete agreed route/return or direct leadership task. No unsafe move or trade occurred.

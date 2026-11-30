@@ -1,1 +1,1 @@
-T.J.: team leader and the person Carlos backs up. Trust 100/100. Held at camp with Justin, Cassie, Carlos, and Ashley through Day 72.
+T.J. is Carlos's trusted second-in-command relationship: Carlos backs him and speaks straight when he disagrees. Trust: 100/100. On Day 84 the team treated T.J. as one of the leaders who could authorize a direct safe task, but no such task arrived.
