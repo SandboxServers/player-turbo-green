@@ -1,1 +1,1 @@
-Cassie is a trusted teammate. Trust: 100/100. On Day 84 she remained in the camp safety hold and did not authorize any movement or trade without a complete route/return or direct T.J./Cadacious task.
+Cassie is a trusted teammate. Trust: 100/100. On Day 84 she remained in the camp safety hold and did not authorize movement or trade without a complete route and return or direct T.J./Cadacious task.
