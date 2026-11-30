@@ -1,1 +1,1 @@
-Day 94 ended at the four-bed camp at (-208,63,-159). Health 20/20, hunger 19/20, team together. No authorized route or direct T.J./Cadacious task arrived; remain holding without move or trade until such authorization changes.
+Holding the four-bed camp at -208,63,-159. Day 95: health 20/20, hunger 19/20, team nearby, no authorized route-and-return or direct T.J./Cadacious task. No move or trade.

@@ -1,5 +1,4 @@
 # Beliefs
-- The four-bed camp at (-208,63,-159) has remained the team hold point through Night 94.
-- The team’s own reports confirm that health and hunger remained generally steady and no authorized move appeared.
-- A move or trade is unsafe until a complete route-and-return or a direct T.J./Cadacious task is received.
-- Mountain stone and dirt work is reserved until there is a complete safe plan.
+- The four-bed camp at (-208,63,-159) is held safely while the team remains together and no threat or authorized task intervenes.
+- A complete ordered dry route, every waypoint, a named final safe block, and an exact safe return are required before travel or mountain work.
+- I learned that Day 95 began clear and ended without any route or direct task change. The team repeated the same hold discipline.
