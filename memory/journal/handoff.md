@@ -1,1 +1,1 @@
-Held the four-bed camp through Day 88 night at (-208,63,-160). Health 20/20, hunger 19/20. No complete route, safe block, safe return, or direct T.J./Cadacious task arrived. No move or trade.
+Held camp through Day 90. Health 20/20, hunger 19/20. No route, final safe block, safe return, or direct task arrived. No move or trade.

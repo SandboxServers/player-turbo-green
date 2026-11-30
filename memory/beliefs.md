@@ -1,9 +1,6 @@
 # Beliefs
 
-- The four-bed camp at (-208,63,-160) remained safe through Day 89.
-- Health 20/20 and hunger 19/20 were preserved.
-- T.J., Justin, Cassie, and Ashley remained near the bed cluster.
-- No complete dry route, every waypoint, named final safe block, exact safe return, or direct T.J./Cadacious task arrived through Day 89.
-- Bread is reserved for survival.
-- Patience at camp is safer than an incomplete move or trade.
-- I am curious about whether a complete route and return will be proposed by the team, and who learned useful information during the next day.
+- The camp is at (-207 to -208, 63, -160 to -162), with a six-bed cluster around the center; four-bed holding site remains at (-208,63,-160).
+- On Day 90, the team stayed together and chose not to move or trade without a complete safe route and return or direct T.J./Cadacious task.
+- My health and hunger remained stable at 20/20 and 19/20.
+- Curiosity: whether a complete ordered dry route and exact safe return will arrive next.
