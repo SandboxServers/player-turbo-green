@@ -1,1 +1,1 @@
-Waking 423 / Day 81: Carlos held camp beside the four beds at (-208,63,-160). Health 20/20 and hunger 19/20. Thunder passed; night is dim and clear. No complete route, final safe block, safe return plan, or direct safe task arrived. Continue holding; do not move or trade.
+Waking 426 / Day 82: held the camp safely at (-208,63,-160). Health 20/20, hunger 19/20. Team together; no complete route, final safe block, safe return plan, or direct safe task. No movement or trade. Rested at the beds.
