@@ -1,3 +1,3 @@
 # Summary
 
-Carlos held the four-bed camp at (-208,63,-160) through Day 85 with T.J., Justin, Cassie, and Ashley. Health remained 20/20 and hunger 19/20. Weather was clear after earlier thunder; no complete ordered dry route, named final safe block, safe return, or direct Cadacious/T.J. task arrived. He made no movement or trade and ended the day safely at camp.
+Carlos Vallerte held the four-bed camp at (-208,63,-160) on Day 85 with T.J., Justin, Cassie, and Ashley. Weather was clear during daylight and dim at night. Health remained 20/20 and hunger 19/20. No complete route and safe return or direct safe task arrived, so Carlos made no movement or trade. The team remained beside the beds and supplies overnight.

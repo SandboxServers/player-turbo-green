@@ -1,8 +1,6 @@
 # Beliefs
 
-- The four-bed camp at (-208,63,-160) remains a reliable safety hold while weather and threats remain uncertain.
-- Carlos must not move or trade without a complete dry route, named final block, and safe return, or a direct safe task from Cadacious or T.J.
-- Holding through Day 85 caused no damage or hunger loss; daylight and clear weather did not justify risk without a route or authorization.
-- No route, safe return, or authorized task arrived during Day 85.
-- The team can hold together at the camp beds, chest, furnace, table, and nearby food source without exhausting them.
-- Day 85 ended safely at camp with no new movement or trade decisions.
+- At the four-bed camp, the team is safest while holding together beside the beds and supplies.
+- No move or trade is authorized unless T.J. or Cadacious provides a direct safe task, or every required person directly agrees to a complete route and return.
+- A complete proposal must name every waypoint, the final safe block, and the safe route back.
+- Unripe wheat is present near camp but did not justify a task or movement.
