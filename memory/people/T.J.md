@@ -1,1 +1,1 @@
-T.J. is my captain and I am his second in command. Trust: 100/100. On Day 78 he held with the team at camp and did not give me a complete route, final safe block, or safe return plan for the mountain. I will back him up and speak plainly, while keeping the agreed mining safety conditions.
+T.J. is Carlos's field leader and closest command authority. Trust: 100/100. Carlos backs him up and tells him straight when they disagree. A complete ordered route and exact return, or a direct safe task from T.J./Cadacious, are required before the team moves or trades.
