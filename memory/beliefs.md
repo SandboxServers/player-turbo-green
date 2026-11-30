@@ -1,4 +1,5 @@
 # Beliefs
-- The camp is held by Carlos and four nearby teammates at a bed cluster; the arrangement is currently safe and requires no unauthorized movement or trade.
-- A complete ordered dry route and exact safe return, or a direct T.J./Cadacious safe task, are the conditions for travel; partial instructions are not enough.
-- Bread is reserved for survival, while regular hunger must be preserved at 19/20 or 20/20.
+- The team is most likely safe while we remain together at the four-bed camp and avoid unplanned movement or trade.
+- A complete ordered route and exact safe return, or a direct safe task from T.J./Cadacious, is still the authorization needed before travel.
+- Bread is for survival only.
+- Rest and holding camp are useful while no authorized task is present.
