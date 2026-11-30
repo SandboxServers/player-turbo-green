@@ -1,1 +1,1 @@
-Held camp at (-208,63,-160) through Day 84. Health 20/20, hunger 19/20. No route, safe return, or direct task arrived. No movement or trade. Wake for daylight or direct proposal; retain the safety hold.
+Held Day 85 safely at camp. Position -208,63,-160; health 20/20, hunger 19/20. No route or direct task arrived. Rested with the team; continue the safety hold at daylight.

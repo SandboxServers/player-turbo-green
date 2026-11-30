@@ -1,1 +1,1 @@
-T.J. is my commander and the person I back up. Trust: 100/100. On Day 78 he held or coordinated the team at camp; no authorized move or trade was needed without a complete safe route and return plan.
+T.J. is Carlos's trusted leader and second-in-command relationship: Carlos backs him up and speaks plainly when disagreeing. Trust: 100/100. No direct safe task arrived on Day 85, so Carlos held camp rather than moving or trading.
