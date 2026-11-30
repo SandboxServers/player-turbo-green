@@ -1,1 +1,1 @@
-Justin is a trusted teammate. Trust: 100/100. On Day 84 he was asked to supply a complete ordered dry grass/dirt route, named waypoints, one final safe block, and a safe return. He did not provide that plan, and no unauthorized movement occurred.
+Justin is a trusted teammate. Trust: 100/100. He remained at camp and did not supply a complete ordered route, final safe block, or safe return on Day 84. I trust him to participate in an agreed safety plan, but no move or trade occurs without its exact completion and direct agreement.

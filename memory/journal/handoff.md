@@ -1,1 +1,1 @@
-Waking 432 / Day 83 night: holding the camp at (-208,63,-160) with the team. Health 20/20, hunger 19/20. No complete dry route, final safe block, safe return, or direct safe task arrived; no movement or trade.
+Held camp at (-208,63,-160) through Day 84. Health 20/20, hunger 19/20. No route, safe return, or direct task arrived. No movement or trade. Wake for daylight or direct proposal; retain the safety hold.
