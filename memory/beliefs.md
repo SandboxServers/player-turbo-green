@@ -6,3 +6,4 @@
 - Unripe wheat is present near camp but did not justify a task or movement.
 - Day 85 ended without a complete route, safe return, or direct safe task; the camp remained held with health 20/20 and hunger 19/20.
 - Day 86 repeated the camp hold; no route, return, or direct safe task arrived, and health and hunger remained unchanged.
+- Waking 451 taught nothing new: the camp and team remained unchanged, so continued waiting is safer than an unauthorized move.
