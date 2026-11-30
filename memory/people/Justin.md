@@ -1,2 +1,2 @@
 - Trust: 100/100
-- Held together at the four-bed camp through Days 101–106; no concern or disagreement arose. No exact route and return arrived by Day 106.
+- Held together at the four-bed camp through Days 101–107; no concern or disagreement arose. No exact route and return arrived by Day 107.

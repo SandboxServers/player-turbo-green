@@ -1,2 +1,2 @@
 - Trust: 100/100
-- Stayed with the team through the camp hold on Day 101. No direct task or complete route-and-return arrived from him or Cadacious.
+- Carlos's field leader and the person whose direct task or field agreement would authorize movement. The team held camp through Day 107 with no complete route-and-return or direct safe task received.
