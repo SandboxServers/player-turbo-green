@@ -4,4 +4,4 @@
 3. Do mountain stone and dirt work only after a complete safe plan; store materials at camp.
 4. Resume soccer and college planning after safety and mountain conditions allow.
 
-Reason: Day 114 ended with no authorization, route agreement, or change in camp conditions, so the no-move/no-trade hold remains necessary.
+Reason: Day 115 ended with no authorization, route agreement, or camp condition change, so the no-move/no-trade hold remains necessary.

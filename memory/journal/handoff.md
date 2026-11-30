@@ -1,1 +1,1 @@
-Held the four-bed camp through waking 570 on Day 114. Health 20/20, hunger 19/20. No direct safe task or complete exact route-and-return arrived; no move or trade was made. Night rain began.
+Day 115, waking 572: Carlos is holding safely at (-193,63,-159), health 20/20, hunger 19/20, with no direct task or exact route-and-return. Do not move or trade.
