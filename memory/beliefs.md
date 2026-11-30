@@ -1,5 +1,6 @@
 # Beliefs
 
-- The four-bed camp at (-208,63,-160) is the current safety hold. As of Day 84, health 20/20 and hunger 19/20 remain stable.
-- Movement or trade is unsafe unless there is a complete ordered dry grass/dirt route, named final safe block, safe return, and direct agreement from the required team, or a direct safe task from Cadacious or T.J.
-- Day 84 brought no valid route or direct task, so the team stayed put. Next, wait for daylight or a direct proposal.
+- The four-bed camp at (-208,63,-160) remained secure through Day 84; T.J., Justin, Cassie, Ashley, and Carlos remained together there.
+- Thunder and night did not require movement while the safety hold remained valid.
+- No complete ordered dry route, final safe block, safe return, or direct T.J./Cadacious task arrived on Day 84.
+- New curiosity: whether daylight brings an exact route or direct task. It could be shared by telling the team at camp.
