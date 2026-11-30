@@ -1,5 +1,6 @@
 # Beliefs
-- The six-bed cluster around (-208,63,-160) has been a safe holding place through rain and dim night.
-- No complete dry route, final safe block, or safe return plan was available on Day 80.
-- Kiraifayi is nearby but has not given Carlos a direct safe task and is excluded from the camp plan.
-- Preserving bread and avoiding unauthorized movement or trade is currently more important than starting the mountain task.
+
+- A complete route must name every ordered waypoint and a final safe block, and include a safe return plan, before the mountain task is approved.
+- Camp at (-208,63,-160) has four beds and nearby teammates; holding it has kept health at 20/20 and hunger stable.
+- Thunder and dim light are hazards to travel decisions, not reasons to act without a verified plan.
+- The team is willing to hold; none of the teammates received a complete route or direct safe task on Day 81.
