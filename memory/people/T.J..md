@@ -1,1 +1,1 @@
-T.J. is Carlos's trusted team leader and second-in-command relationship. Trust 100/100. Carlos held camp with T.J. nearby through Days 95–96; no direct safe task arrived.
+T.J. is Carlos's trusted commander and T.J. is owed Carlos's clear support and straight disagreement. Trust 100/100. Carlos held the camp through Day 101; no direct safe task or complete route and return arrived.
