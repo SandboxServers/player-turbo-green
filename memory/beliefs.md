@@ -1,4 +1,5 @@
 # Beliefs
-- The four-bed camp at (-208,63,-159) is held safely while the team remains together and no threat or authorized task intervenes.
-- A complete ordered dry route, every waypoint, a named final safe block, and an exact safe return are required before travel or mountain work.
-- I learned that Day 95 began clear and ended without any route or direct task change. The team repeated the same hold discipline.
+
+- The camp bed cluster at (-208,63,-159) remained the secure hold through Day 95; the team was nearby and no unauthorized route or trade was needed.
+- The wandering trader’s presence did not produce an accepted task or complete route during the hold.
+- Bright/clear camp conditions and steady health support the continued hold rather than unplanned mountain work.
