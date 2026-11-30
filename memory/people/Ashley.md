@@ -1,3 +1,3 @@
 - Trust: 100/100
-- Held together at the four-bed camp through Days 101–109; no concern or disagreement arose.
-- No authorized move arrived through Day 109.
+- Held together at the four-bed camp through Days 101–113; no concern or disagreement arose.
+- No authorized move arrived through Day 113.

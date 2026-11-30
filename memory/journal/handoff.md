@@ -1,1 +1,1 @@
-Day 112 ended safely at the four-bed camp. Health 20/20, hunger 19/20. No direct task or complete route-and-return agreement arrived; continue the no-move/no-trade hold until T.J./Cadacious directs a safe task or the full route and exact return are agreed.
+At end of Day 113, hold safely at the four-bed camp (-194,63,-159). Health 20/20, hunger 19/20. No direct safe task or exact complete route-and-return agreement arrived. Continue no-move/no-trade hold; no need to trade with nearby wandering trader.

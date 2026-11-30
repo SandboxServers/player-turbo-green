@@ -1,2 +1,3 @@
 - Trust: 100/100
-- Carlos's field leader and the person whose direct task or field agreement would authorize movement. The team held camp through Day 107 with no complete route-and-return or direct safe task received.
+- Loyal leader and teammate; Carlos supports T.J. and speaks plainly when they disagree.
+- No direct safe task arrived through Day 113.
