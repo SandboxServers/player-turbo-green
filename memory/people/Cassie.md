@@ -1,2 +1,2 @@
 - Trust: 100/100
-- Held together at the four-bed camp through Day 101; no concern or disagreement arose.
+- Held together at the four-bed camp through Days 101–102; no concern or disagreement arose.
