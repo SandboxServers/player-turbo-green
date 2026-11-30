@@ -1,1 +1,1 @@
-Waking 520, Day 102, held at -205,63,-162 with the team. Health 20/20, hunger 19/20. No move or trade remains authorized.
+Hold at camp: no move or trade. Health 20/20, hunger 19/20. A complete ordered route and exact safe return, or direct T.J./Cadacious task, is still required.

@@ -1,4 +1,4 @@
 # Beliefs
-- The camp was held safely with T.J., Justin, Cassie, Ashley, and others close by during Day 103.
-- No complete ordered route, every waypoint, named final safe block, exact safe return, or direct task arrived, so remaining in place is safer than unplanned travel or trade.
-- A held bed cluster and steady health and hunger are reliable conditions for continuing camp safety.
+- The camp is held by Carlos and four nearby teammates at a bed cluster; the arrangement is currently safe and requires no unauthorized movement or trade.
+- A complete ordered dry route and exact safe return, or a direct T.J./Cadacious safe task, are the conditions for travel; partial instructions are not enough.
+- Bread is reserved for survival, while regular hunger must be preserved at 19/20 or 20/20.
