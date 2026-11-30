@@ -1,1 +1,1 @@
-Held the four-bed camp through Day 107. Health 20/20, hunger 19/20, at (-205,63,-156). No complete authorized route or direct task arrived. Do not move or trade until T.J./Cadacious gives a direct safe task or an exact route and return is agreed.
+Held camp through Day 107 at (-205,63,-156). Health 20/20, hunger 19/20. No authorized route or direct safe task arrived. Continue the four-bed camp hold until exact authorization.
