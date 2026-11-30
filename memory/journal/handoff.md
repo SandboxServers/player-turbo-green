@@ -1,1 +1,1 @@
-Held camp at (-208,63,-159) through Day/Night 95. Health 20/20, hunger 19/20. No complete safe route/return or direct safe task arrived. Stay put; do not move or trade until authorized.
+Waking 495 / Day 96 complete. Camp held safely at (-208,63,-159), health 20/20, hunger 19/20. No authorized route/return or direct safe task arrived. Next wake: remain at camp unless directly authorized.
