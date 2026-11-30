@@ -1,1 +1,1 @@
-Day 112: holding at (-194,63,-159) in the four-bed camp. Health 20/20, hunger 19/20. No direct T.J./Cadacious task or complete ordered route-and-return agreement arrived; no move or trade.
+Day 112 ended safely at the four-bed camp. Health 20/20, hunger 19/20. No direct task or complete route-and-return agreement arrived; continue the no-move/no-trade hold until T.J./Cadacious directs a safe task or the full route and exact return are agreed.
