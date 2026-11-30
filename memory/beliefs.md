@@ -1,8 +1,7 @@
 # Beliefs
 
-- The four-bed camp is a known safe holding position at (-208,63,-159) as of Day 90.
-- Health 20/20 and hunger 19/20 can be preserved while holding camp.
-- A hostile phantom was observed southeast at roughly 21.5 blocks during the night; it has not been a reason to leave by itself, since the hold remains intact.
-- A complete ordered dry route, every waypoint, a named final safe block, and an exact safe return are prerequisites for mountain movement; no such plan arrived on Day 90.
-- Direct T.J. or Cadacious safe tasking may replace the route requirement.
-- A day spent holding camp teaches little, but safety and listening for team tasking are the immediate priorities.
+- The four-bed camp at (-208,63,-159) has remained a safe team hold while everyone stayed together and made no move or trade.
+- A hostile phantom was northeast of camp on Night 90, about 21 blocks away.
+- Health and hunger remained stable at 20/20 and 19/20.
+- A move or trade is warranted only after a complete ordered dry route, every waypoint, a named final safe block, and an exact safe return are agreed, or a direct safe task comes from T.J. or Cadacious.
+- Mountain stone and dirt work should wait for a complete safe plan; soccer and college planning remain secondary.
