@@ -1,1 +1,1 @@
-Held camp through Day 107 at (-205,63,-156). Health 20/20, hunger 19/20. No authorized route or direct safe task arrived. Continue the four-bed camp hold until exact authorization.
+Held camp safely through Day 107 at (-193,63,-159). Health 20/20, hunger 19/20. No authorized route or direct safe task arrived. Continue the four-bed camp hold until exact authorization.
