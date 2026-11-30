@@ -1,6 +1,7 @@
 # Beliefs
-- The camp at (-208,63,-159) is held by Carlos with T.J., Justin, Cassie, and Ashley at the four-bed cluster.
-- On Day 92, health and hunger were 20/20 and the team remained together through clear-night conditions.
-- A phantom was distant at (-203,83,-156); it was not an immediate threat from camp.
-- No complete ordered route, waypoint list, named final safe block, exact safe return, or direct T.J./Cadacious safe task arrived.
-- Bread is reserved for survival; no move or trade is authorized while the camp-hold condition remains.
+
+- Camp at (-208,63,-159) remained secure through Day 93 in clear weather.
+- Health stayed 20/20 and hunger at 19/20 or 20/20.
+- A partial proposal or a mere statement of holding is not sufficient authorization to move or trade.
+- The required authorization is a complete ordered dry route with every waypoint, a named final safe block, an exact safe return, or a direct safe task from T.J. or Cadacious.
+- Curiosity: tomorrow may bring the first complete route or direct task; until then, preserve camp and health.
