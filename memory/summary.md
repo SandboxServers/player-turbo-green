@@ -1,3 +1,1 @@
-# Summary
-
-Carlos Vallerte held the four-bed camp through Day 90 with T.J., Justin, Cassie, and Ashley nearby. Health remained 20/20 and hunger 19/20. A hostile phantom was observed northeast of camp during the night, but the team remained together and did not move or trade. No complete route, exact return, or direct T.J./Cadacious task arrived, so Carlos continues to hold camp. Mountain work and soccer planning remain secondary until safety conditions and a direct plan are complete.
+Carlos Vallerte held the four-bed camp through Day 90 with T.J., Justin, Cassie, and Ashley nearby. Health was 20/20 and hunger 19/20. A hostile phantom was close to camp during the night, first reported northeast and later seen east. No complete route, exact return, or direct T.J./Cadacious task arrived, so Carlos kept the team in place and made no move or trade. Mountain work and soccer planning remain secondary until safety conditions are met.
