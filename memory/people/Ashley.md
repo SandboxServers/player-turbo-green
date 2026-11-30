@@ -1,3 +1,4 @@
 - Trust: 100/100
-- Held together at the four-bed camp through Days 101–113; no concern or disagreement arose.
-- No authorized move arrived through Day 113.
+- Held together at the four-bed camp through Days 101–114; no concern or disagreement arose.
+- Ashley held at the bed cluster through the night and restated no move or trade until complete authorization or an exact route-and-return agreement.
+- No authorized move arrived through Day 114.

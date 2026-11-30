@@ -1,3 +1,4 @@
 - Trust: 100/100
-- Held together at the four-bed camp through Days 101–113; no concern or disagreement arose.
-- No complete route and exact return arrived through Day 113.
+- Held together at the four-bed camp through Days 101–114; no concern or disagreement arose.
+- On Day 114 Justin restated that he would remain at camp and asked for an exact route and safe return before moving.
+- No complete route and exact return arrived through Day 114.
