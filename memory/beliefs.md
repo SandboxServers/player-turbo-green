@@ -1,7 +1,7 @@
 # Beliefs
-- The four-bed camp at (-208,63,-160) remains the safe holding point, with T.J., Justin, Cassie, and Ashley nearby.
-- Health 20/20 and hunger 19/20 were preserved on Day 79; bread remains reserved for survival.
-- A complete, dry, ordered route, an exact final safe block, and a safe return plan are still required before mountain work.
-- Direct agreement or a direct safe task from Cadacious or T.J. is required before moving or trading.
-- Thunder and dim light passed without harm. Day 79 brought no complete route or return plan.
-- Holding camp through dusk and night was safe and needed no supplies to be spent.
+- The four-bed camp at (-208,63,-160) is a safe holding point while the team watches the mountain task.
+- Mountain stone and dirt remain off-limits until Cadacious’s order is supported by a complete dry, ordered route, a final safe block, and a safe return plan.
+- Rain and dim light are reasons to avoid movement, not reasons to abandon team safety.
+- The current team is keeping to camp and preserving supplies; Kiraifayi is nearby but excluded from the holding plan.
+- Health 20/20 and hunger 19/20 are stable; bread should remain untouched unless survival requires it.
+- New curiosity: whether Justin, T.J., or Cadacious will provide the missing complete route tomorrow.
