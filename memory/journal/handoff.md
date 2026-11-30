@@ -1,1 +1,1 @@
-Waking 427 / Day 82: held the camp safely at (-208,63,-160). Health 20/20, hunger 19/20. Team together; no complete route, final safe block, safe return plan, or direct safe task. No movement or trade. Rested at the beds.
+Waking 432 / Day 83 night: holding the camp at (-208,63,-160) with the team. Health 20/20, hunger 19/20. No complete dry route, final safe block, safe return, or direct safe task arrived; no movement or trade.
