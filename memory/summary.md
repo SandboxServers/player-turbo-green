@@ -1,4 +1,4 @@
 # Summary
-Carlos Vallerte is T.J.'s loyal, decisive second-in-command: determined, sharp, hardworking, and disciplined. Through Day 109 he held the secured bed-cluster camp. Health remained 20/20 and hunger 19/20 through rain and night. No complete dry route, every waypoint, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Carlos made no move or trade and rested safely.
+Carlos Vallerte is T.J.'s loyal, decisive second-in-command: determined, sharp, hardworking, and disciplined. Through Day 109 he held the secured bed-cluster camp at (-194,63,-159). Health remained 20/20 and hunger 19/20 through rain and clear weather. No complete ordered dry route, every waypoint, named final safe block, exact safe return, direct T.J./Cadacious task, or separately agreed proposal arrived. Carlos made no move or trade.
 
-The camp and team remain the immediate priority. He will act only on a direct safe authorization or an ordered route with exact return agreed by the team.
+The camp and team remain the immediate priority. Nearby teammates also maintained the hold. Carlos will act only on direct safe authorization or an explicitly agreed complete route and exact return.
