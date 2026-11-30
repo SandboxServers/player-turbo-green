@@ -1,1 +1,1 @@
-Waking 505 ended Day 98 safely. Carlos held camp, health 20/20, hunger 19/20. No complete safe route-and-return or direct safe task arrived. Make no move or trade until authorization.
+Waking 514 ended Day 101 safely with the team at the four-bed camp. Health 20/20, hunger 19/20. No complete safe route-and-return or direct T.J./Cadacious task arrived; no move or trade was made.
