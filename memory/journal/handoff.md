@@ -1,1 +1,1 @@
-Held Day 85 safely at camp. Position -208,63,-160; health 20/20, hunger 19/20. No route or direct task arrived. Rested with the team; continue the safety hold at daylight.
+Day 85 ended safely at camp at (-208,63,-160). Health 20/20, hunger 19/20. No route or direct task arrived; continue the safety hold at daylight.
