@@ -1,1 +1,1 @@
-Day 85 ended with the team holding at the four-bed camp at (-208,63,-160). No direct safe task or complete route/return arrived. Health 20/20, hunger 19/20.
+Held Day 85 at the four-bed camp. Health 20/20, hunger 19/20. No complete route/return or direct safe task; no move or trade. Safe next action: wait at camp for an authorized proposal or task.
