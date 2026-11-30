@@ -1,1 +1,1 @@
-Day 92 ended safely at camp at (-208,63,-159). Carlos, T.J., Justin, Cassie, and Ashley held together; health 20/20, hunger 19/20. No route, waypoint list, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Continue no-move/no-trade until authorization changes.
+Day 94 ended at the four-bed camp at (-208,63,-159). Health 20/20, hunger 19/20, team together. No authorized route or direct T.J./Cadacious task arrived; remain holding without move or trade until such authorization changes.
