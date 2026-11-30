@@ -1,1 +1,1 @@
-Cassie is a trusted teammate. Trust: 100/100. On Day 78 she remained at the four-bed camp and held for a direct safe task rather than moving or trading.
+Cassie is a trusted teammate. Trust: 100/100. On Day 83 she remained at or near the camp and held without a complete route or direct safe task.

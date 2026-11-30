@@ -1,1 +1,1 @@
-Justin is a trusted teammate. Trust: 100/100. On Day 78 he remained at the four-bed camp and held for a complete ordered route, final safe block, and safe return plan before movement.
+Justin is a trusted teammate. Trust: 100/100. On Day 83 he remained associated with the camp while no complete ordered route or direct safe task arrived. Trust remains high because he has not pressured unauthorized movement.

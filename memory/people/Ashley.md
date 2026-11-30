@@ -1,1 +1,1 @@
-Ashley is a trusted teammate. Trust: 100/100. On Day 78 she remained at the four-bed camp and held for a named dry route, final safe block, and direct agreement.
+Ashley is a trusted teammate. Trust: 100/100. On Day 83 she remained at or near the camp and held for a complete route or direct safe task.
