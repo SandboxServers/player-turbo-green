@@ -1,1 +1,1 @@
-Held the four-bed cluster at (-194,63,-159) through Day 110. Health 20/20, hunger 19/20, night settled dim and rainy. No direct safe task or complete ordered route-and-return arrived; no move or trade. Resume only on a direct safe task or agreed route and exact return.
+Day 112: holding at (-194,63,-159) in the four-bed camp. Health 20/20, hunger 19/20. No direct T.J./Cadacious task or complete ordered route-and-return agreement arrived; no move or trade.
