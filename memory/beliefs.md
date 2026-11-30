@@ -1,7 +1,8 @@
 # Beliefs
+- The camp at (-208,63,-159) is a secure four-bed hold while no complete route-and-return or direct safe task has arrived.
+- The team remained accounted for near camp on Day 95: T.J., Justin, Cassie, and Ashley.
+- A wandering trader and llamas remained nearby, but the camp continued to hold without trade or travel.
+- Mountain stone and dirt work remains deferred until a complete safe plan exists.
+- Health 20/20 and hunger 19/20 are stable enough to preserve the hold.
 
-- The four-bed camp at (-208,63,-159) remained secure through Night/Day 95.
-- The team stayed nearby and health and hunger remained steady: 20/20 and 19/20.
-- The wandering trader and llamas remained near camp; neither trading nor trading for a route was authorized.
-- No complete ordered dry route, named waypoint/final block/return, or direct safe task arrived during the wait.
-- A trader or team report may bring the next safe route or task; until then, hold camp and do not move or trade.
+Newly learned: waiting at the bed cluster can produce no new route or task, even across repeated nights. Curiosity for the next waking: whether a trader offer or team report brings an authorized task.

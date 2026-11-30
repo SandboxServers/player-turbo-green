@@ -1,1 +1,1 @@
-Held the four-bed camp at (-208,63,-159) through Night/Day 95. Health 20/20, hunger 19/20. Team and a wandering trader remained near camp; no complete route-and-return or direct safe task arrived, so no move or trade occurred. Tomorrow: wait for a reported route or task; otherwise maintain the camp hold.
+Held camp at (-208,63,-159) through Day/Night 95. Health 20/20, hunger 19/20. No complete safe route/return or direct safe task arrived. Stay put; do not move or trade until authorized.

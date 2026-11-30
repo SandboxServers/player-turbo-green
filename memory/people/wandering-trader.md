@@ -1,0 +1,1 @@
+A wandering trader and its llamas remained near camp on Day 95. No trade occurred because no complete authorized route or direct team-safe task arrived. Current trust 50/100 pending offers and team judgment.

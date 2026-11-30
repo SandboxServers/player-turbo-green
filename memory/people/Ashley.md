@@ -1,1 +1,1 @@
-Ashley is a trusted teammate. Trust: 100/100. She held with the team through Days 84-94 and continued to require a complete route and return or direct leadership task before movement or trade.
+Ashley is a trusted teammate. Trust 100/100. Carlos held camp with Ashley nearby on Day 95; no direct safe task arrived.

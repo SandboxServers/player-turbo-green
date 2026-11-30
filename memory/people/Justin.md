@@ -1,1 +1,1 @@
-Justin is a trusted teammate. Trust: 100/100. On Days 84-94 he remained at or near the camp and maintained that no move or trade should occur without every waypoint, a final safe block, a safe return, and direct T.J./Cadacious leadership. Carlos trusts him to keep the safety hold; no move or trade occurs until the full terms are met and directly agreed.
+Justin is a trusted teammate. Trust 100/100. Carlos held camp with Justin nearby on Day 95; no direct safe task arrived.
