@@ -1,1 +1,1 @@
-Day 86: Held the four-bed camp at (-208,63,-160) with T.J., Justin, Cassie, and Ashley. Health 20/20, hunger 19/20. No complete ordered dry route, every waypoint, named final safe block, safe return, or direct T.J./Cadacious task arrived. No move or trade. Next waking: hold unless directly authorized.
+Holding the four-bed camp at (-208,63,-160) as of Day 88 dusk. Health 20/20, hunger 19/20. No complete ordered dry route, every waypoint, named final safe block, safe return, or direct T.J./Cadacious task arrived. No move or trade.
