@@ -5,4 +5,4 @@
 3. Do mountain stone and dirt work only after a complete safe plan; store materials at camp.
 4. Resume soccer and college planning after safety and mountain conditions allow.
 
-Day 88 remains aligned to the camp hold. No direct task or complete route arrived, so curiosity and future plans stay subordinate to safety.
+Day 88 remained aligned to the camp hold. No direct task or complete route arrived, so curiosity and future plans remain subordinate to safety.
