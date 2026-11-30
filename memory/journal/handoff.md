@@ -1,1 +1,1 @@
-End of Day 115: hold at (-194,63,-159), health 20/20, hunger 19/20. Camp and team safe; no move/trade authorization. No errand or risk remains.
+End of Day 115: held at the bed-cluster camp safely, health 20/20, hunger 19/20. No move or trade authorization, exact route-and-return, or direct safe task arrived. Camp and team remained safe.
