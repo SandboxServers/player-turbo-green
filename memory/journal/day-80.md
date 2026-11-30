@@ -1,0 +1,1 @@
+Carlos held the four-bed camp at (-208,63,-160) through rain and dim night. Health remained 20/20 and hunger 19/20; bread stayed untouched. No complete dry route, final safe block, safe return plan, or direct safe task arrived. The team remained near the beds; Kiraifayi approached but did not trigger any unsafe move or trade.

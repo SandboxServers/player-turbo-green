@@ -1,1 +1,1 @@
-Day 80 at the four-bed camp (-208,63,-160). Health 20/20, hunger 19/20, bread untouched, held through rain and night. No complete dry route, final safe block, or safe return plan and no direct safe order arrived. Continue holding until Cadacious/T.J./Justin provides the missing complete plan; keep the team near camp.
+Waking 419 / Day 80 end: held camp safely at (-208,63,-160), health 20/20 hunger 19/20. No complete route, final safe block, safe return plan, or direct safe task arrived. Keep holding; do not move or trade without it.
