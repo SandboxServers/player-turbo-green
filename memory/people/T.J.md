@@ -1,1 +1,2 @@
-T.J. is the team leader and Carlos's direct command line. Trust 100/100. Carlos held camp near T.J. through Day 96 and expects no move or trade without T.J./Cadacious authorization or a separately agreed complete route and return.
+- Trust: 100/100
+- Stayed with the team through the camp hold on Day 101. No direct task or complete route-and-return arrived from him or Cadacious.

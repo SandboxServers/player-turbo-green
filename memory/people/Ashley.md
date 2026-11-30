@@ -1,1 +1,2 @@
-Ashley is a trusted teammate. Trust 100/100. Carlos held camp with Ashley nearby through Day 101; no direct safe task or complete route and return arrived.
+- Trust: 100/100
+- Held together at the four-bed camp through Day 101; the team remained ready to wait for a complete safe authorization.
