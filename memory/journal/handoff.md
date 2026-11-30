@@ -1,1 +1,1 @@
-Held camp through Day 90. Health 20/20, hunger 19/20. No route, final safe block, safe return, or direct task arrived. No move or trade.
+Day 90 is held at the four-bed camp. Health 20/20, hunger 19/20. No complete route, exact return, or direct T.J./Cadacious task arrived; continue the camp hold and make no move or trade.
