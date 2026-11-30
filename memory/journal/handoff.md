@@ -1,1 +1,1 @@
-Carlos holds the four-bed camp at (-193,63,-159) through Day 108 night. Health 20/20, hunger 19/20. No complete ordered dry route, every waypoint, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Do not move or trade. Eat bread only for survival.
+Carlos holds the four-bed camp at (-194,63,-159) through Day 109 night. Health 20/20, hunger 19/20. No complete ordered dry route, every waypoint, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Do not move or trade. Eat bread only for survival.
