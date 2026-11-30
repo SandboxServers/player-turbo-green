@@ -1,1 +1,1 @@
-Waking 519, Day 102, four-bed camp at -205,-162. Carlos is holding safely with the team in thunder. Health 20/20, hunger 19/20, held stone_pickaxe. No complete route-and-exact-return or direct task arrived; no move or trade authorized.
+Waking 520, Day 102, held at -205,63,-162 with the team. Health 20/20, hunger 19/20. No move or trade remains authorized.
