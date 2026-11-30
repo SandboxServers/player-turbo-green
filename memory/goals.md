@@ -3,5 +3,3 @@
 2. Preserve health 20/20 and hunger 19/20 or 20/20; eat bread only for survival.
 3. Do mountain stone and dirt work only after a complete safe plan; store materials at camp.
 4. Resume soccer and college planning after safety and mountain conditions allow.
-
-Next curiosity: an authorized route or direct safe task may arrive by team report or trader contact.
