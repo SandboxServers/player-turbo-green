@@ -1,1 +1,1 @@
-Hold at camp: no move or trade. Health 20/20, hunger 19/20. A complete ordered route and exact safe return, or direct T.J./Cadacious task, is still required.
+Hold at the four-bed camp: no move or trade. Health 20/20, hunger 19/20. No complete route-and-exact-return or direct T.J./Cadacious task arrived on Day 104.
