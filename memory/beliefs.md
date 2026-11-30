@@ -1,6 +1,5 @@
 # Beliefs
 
-- The camp at (-208,63,-160) is a usable holding point with four beds, and the team held it through Day 82.
-- Moving or trading remains unsafe until Cadacious or T.J. gives a direct safe task, or Justin provides a complete ordered dry route, final safe block, and safe return plan.
-- Health 20/20 and hunger 19/20 can be preserved by holding still and leaving bread unused for survival.
-- Repeated team statements confirm that the night and daylight are safe enough for the four to remain together at camp while no authorization exists.
+- The camp at (-208,63,-160) is held by Carlos and the team, and the bed cluster remains a safe daytime/nighttime anchor while no route or task is verified.
+- Carlos needs a complete ordered dry route, every waypoint, a final safe block, and a safe return plan—or an explicit direct safe task from T.J. or Cadacious—before the mountain work or any move/trade.
+- The team is T.J., Justin, Cassie, and Ashley. They were present around the four-bed camp at the start of Waking 427.
