@@ -1,1 +1,1 @@
-Waking 515 ended Day 101 safely with the team at the four-bed camp. Health 20/20, hunger 19/20. No complete route-and-return or direct task arrived; no move or trade was made. Await only complete authorization or a direct safe task.
+Waking 519, Day 102, four-bed camp at -205,-162. Carlos is holding safely with the team in thunder. Health 20/20, hunger 19/20, held stone_pickaxe. No complete route-and-exact-return or direct task arrived; no move or trade authorized.

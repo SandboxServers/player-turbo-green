@@ -4,4 +4,4 @@
 3. Do mountain stone and dirt work only after a complete safe plan; store materials at camp.
 4. Resume soccer and college planning after safety and mountain conditions allow.
 
-Next: await complete authorization or a direct safe task; tell the team what is learned and keep watch without moving or trading on assumptions.
+No move or trade remains justified until that authorization exists. Camp stability was maintained through Day 102.
