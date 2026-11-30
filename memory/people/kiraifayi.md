@@ -1,0 +1,2 @@
+# Kiraifayi
+Trust: unknown. On Day 107, Kiraifayi repeatedly demanded that the team come or pick new beds. The request lacked a complete route, waypoints, a named final safe block, exact return, and direct team agreement, so Carlos did not act on it.
