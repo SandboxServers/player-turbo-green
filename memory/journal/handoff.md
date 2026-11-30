@@ -1,1 +1,1 @@
-Day 90 ended held safely at the four-bed camp. Health 20/20, hunger 19/20. A hostile phantom was reported 23 blocks west. No complete route, exact return, or direct T.J./Cadacious task arrived. Continue holding camp; make no move or trade.
+Day 90 ended at the four-bed camp held safely at (-208,63,-159). Health 20/20, hunger 19/20. A hostile phantom remained southeast. No complete route, exact return, or direct T.J./Cadacious task arrived. Hold camp; make no move or trade.

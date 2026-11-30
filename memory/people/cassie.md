@@ -1,1 +1,1 @@
-Cassie Chan holds at the four-bed camp and refuses movement or trade without a complete route and safe return or direct safe task. Trust 90/100: calm, cautious, consistent with team safety.
+Cassie was with the team at the camp bed cluster on Day 90. Trust: 90/100; loyal team member, and no new disagreement or concern arose.

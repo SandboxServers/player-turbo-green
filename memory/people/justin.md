@@ -1,0 +1,1 @@
+Justin was with the team at the camp bed cluster on Day 90. Trust: 90/100; loyal team member, and no new disagreement or concern arose.

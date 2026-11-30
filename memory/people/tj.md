@@ -1,0 +1,1 @@
+T.J. is Carlos's captain and second-in-command relationship: Carlos backs him up and speaks plainly. Trust: 100/100. Carlos requires T.J.'s direct safe task or complete route and exact return before moving.
