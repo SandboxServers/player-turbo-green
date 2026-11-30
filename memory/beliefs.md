@@ -1,6 +1,6 @@
 # Beliefs
-- The team is most likely safe while we remain together at the four-bed camp and avoid unplanned movement or trade.
+- The team is safest while we remain together at the four-bed camp and avoid unplanned movement or trade.
 - A complete ordered route and exact safe return, or a direct safe task from T.J./Cadacious, is still the authorization needed before travel.
 - Bread is for survival only.
 - Rest and holding camp are useful while no authorized task is present.
-- Through Day 104, bright daylight and dim night brought no threat, and remaining at the bed cluster preserved health and team cohesion.
+- Through Day 105, the camp remained held with no threat or need to move; health stayed 20/20 and hunger 19/20.
