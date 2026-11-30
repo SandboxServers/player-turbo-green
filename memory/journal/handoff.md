@@ -1,1 +1,1 @@
-Day 115 ended safely at camp (-193,63,-159), health 20/20, hunger 19/20. No route authorization or direct task arrived; hold without moving or trading.
+End of Day 115: hold at (-194,63,-159), health 20/20, hunger 19/20. Camp and team safe; no move/trade authorization. No errand or risk remains.
