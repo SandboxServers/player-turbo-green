@@ -1,1 +1,1 @@
-Day 90 ended safely at (-208,63,-159). Health 20/20, hunger 19/20. Phantom remained east of camp. The team held with no route or direct task. Keep no-move/no-trade until T.J. or Cadacious supplies the complete dry route and exact safe return, or a direct safe task.
+Day 91 ended at camp at (-208,63,-159). Health 20/20, hunger 19/20, team held. No complete dry route, waypoint list, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Continue no-move/no-trade until authorization changes.
