@@ -1,5 +1,6 @@
 # Beliefs
-- The camp at (-208,63,-159) is currently the safe hold point, with four nearby beds and team members T.J., Justin, Cassie, and Ashley.
-- On Days 95–96, no complete route-and-return or direct safe task arrived; holding at camp remains safer than moving or trading.
-- Health 20/20 and hunger 19/20 are currently steady.
-- Curiosity: the team may next receive an authorized complete route or a direct safe task from T.J. or Cadacious.
+- The camp at (-208,63,-159) is the safe hold point, with four nearby beds and teammates nearby.
+- Through Days 95–96, no complete route-and-return or direct safe task arrived; holding camp remained safer than moving or trading.
+- Health 20/20 and hunger 19/20 remained steady during Night 96.
+- A wandering trader remained west of camp, but no authorized reason to trade existed.
+- Curiosity: an authorized complete route or direct safe task may arrive next.

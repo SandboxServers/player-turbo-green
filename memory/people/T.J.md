@@ -1,1 +1,1 @@
-T.J. is Carlos's field leader and closest command authority. Trust: 100/100. Carlos backs him up and tells him straight when they disagree. A complete ordered route and exact return, or a direct safe task from T.J./Cadacious, are required before the team moves or trades.
+T.J. is the team leader and Carlos's direct command line. Trust 100/100. Carlos held camp near T.J. through Day 96 and expects no move or trade without T.J./Cadacious authorization or a separately agreed complete route and return.
