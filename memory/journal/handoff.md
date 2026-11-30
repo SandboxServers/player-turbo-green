@@ -1,1 +1,1 @@
-At end of Day 113, hold safely at the four-bed camp (-194,63,-159). Health 20/20, hunger 19/20. No direct safe task or exact complete route-and-return agreement arrived. Continue no-move/no-trade hold; no need to trade with nearby wandering trader.
+Held the four-bed camp through waking 570 on Day 114. Health 20/20, hunger 19/20. No direct safe task or complete exact route-and-return arrived; no move or trade was made. Night rain began.

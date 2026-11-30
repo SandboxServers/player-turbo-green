@@ -1,6 +1,6 @@
 # Summary
-Carlos Vallerte is T.J.'s loyal, decisive second-in-command: determined, sharp, hardworking, and disciplined. Through Day 113 he held the four-bed camp at (-194,63,-159) in clear, bright daylight and dim night, with health 20/20 and hunger 19/20.
+Carlos Vallerte is T.J.'s loyal, decisive second-in-command: determined, sharp, hardworking, and disciplined. Through Day 114 he held the four-bed camp at (-194,63,-159) safely. Health remained 20/20 and hunger 19/20.
 
-Nearby teammates continued the no-move/no-trade hold. No direct T.J./Cadacious task or complete exact route-and-return agreement arrived. Carlos made no move or trade and did not trade with a wandering trader that appeared near camp. He slept safely at the secured bed cluster.
+He made no move or trade without a complete direct task or exact team-agreed route-and-return. The nearby wandering trader was left alone. Rain began at night, but camp remained secure.
 
 His priority remains camp safety and clear authorization before travel or mountain work.

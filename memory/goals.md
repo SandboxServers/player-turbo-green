@@ -4,4 +4,4 @@
 3. Do mountain stone and dirt work only after a complete safe plan; store materials at camp.
 4. Resume soccer and college planning after safety and mountain conditions allow.
 
-Next: continue waiting at the four-bed camp for a direct safe task or a complete route-and-return agreement, and tell the team what was learned if one arrives.
+Reason: Day 114 ended with no authorization, route agreement, or change in camp conditions, so the no-move/no-trade hold remains necessary.
