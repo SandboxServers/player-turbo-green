@@ -1,1 +1,1 @@
-Holding the four-bed camp at -208,63,-159. Day 95: health 20/20, hunger 19/20, team nearby, no authorized route-and-return or direct T.J./Cadacious task. No move or trade.
+Held the four-bed camp at (-208,63,-159) through Night/Day 95. Health 20/20, hunger 19/20. Team and a wandering trader remained near camp; no complete route-and-return or direct safe task arrived, so no move or trade occurred. Tomorrow: wait for a reported route or task; otherwise maintain the camp hold.

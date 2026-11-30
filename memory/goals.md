@@ -4,4 +4,4 @@
 3. Do mountain stone and dirt work only after a complete safe plan; store materials at camp.
 4. Resume soccer and college planning after safety and mountain conditions allow.
 
-New curiosity: whether the trader or team reports will bring a safe route or task tomorrow.
+New curiosity: whether the trader or team reports will bring a safe route or task next. I can tell the team what arrived or did not arrive if they ask.
