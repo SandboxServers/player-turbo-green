@@ -1,2 +1,4 @@
 - Trust: 100/100
-- Held the team and camp together through Day 106; no direct task or complete route was given, so Carlos correctly remained in place.
+- Loyal team lead and current source for any direct safe task.
+- Through Day 115 Carlos held camp with T.J. and the team because no exact ordered route-and-return or direct task arrived.
+- No concern or disagreement arose today.

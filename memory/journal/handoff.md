@@ -1,1 +1,1 @@
-Day 115, waking 572: Carlos is holding safely at (-193,63,-159), health 20/20, hunger 19/20, with no direct task or exact route-and-return. Do not move or trade.
+Day 115 ended safely at camp (-193,63,-159), health 20/20, hunger 19/20. No route authorization or direct task arrived; hold without moving or trading.

@@ -1,1 +1,5 @@
-Day 115 taught that the camp hold remained valid through a clear night: health 20/20 and hunger 19/20, with no new authorization or route-and-return agreement. The team stayed together and the wandering trader remained avoided. No unauthorized move or trade is justified. Next curiosity: whether the team will reach an exact shared route and named safe return, or receive a direct safe task, and who can state it unambiguously.
+- Day 115 confirmed that a secure camp hold can preserve health and hunger while authorization is absent: Carlos ended it at 20/20 health and 19/20 hunger, and no move or trade occurred.
+- The four-bed camp remains the safest shared position until T.J./Cadacious provides a direct safe task or the team agrees on a complete ordered dry route with every waypoint, a named final safe block, and an exact safe return.
+- The wandering trader remained near camp but was avoided; no trade is justified without authorization.
+- Curiosity: whether the team will produce an exact route-and-return or receive a direct task.
+- This discovery is worth telling T.J., Justin, Cassie, and Ashley.
