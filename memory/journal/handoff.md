@@ -1,1 +1,1 @@
-Held the bed cluster through Day 110. Health 20/20, hunger 19/20. No direct safe task or complete ordered route-and-return arrived; no move or trade. Continue the hold and wait.
+Held the four-bed cluster at (-194,63,-159) through Day 110. Health 20/20, hunger 19/20, night settled dim and rainy. No direct safe task or complete ordered route-and-return arrived; no move or trade. Resume only on a direct safe task or agreed route and exact return.
