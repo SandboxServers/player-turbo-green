@@ -1,1 +1,3 @@
-Carlos Vallerte held the four-bed camp at (-208,63,-159) through Day/Night 96 with team members nearby. Health stayed 20/20 and hunger 19/20. No complete ordered dry route, every waypoint, named final safe block, exact safe return, or direct safe task arrived. Mountain work and trading remained deferred. Next waking: remain at camp unless directly authorized.
+Carlos Vallerte held the four-bed camp at (-208,63,-159) through Day/Night 96 with T.J., Justin, Cassie, Ashley, and other team agents nearby. Health remained 20/20 and hunger 19/20. Clear dim night conditions brought no authorized route/return or direct safe task, so movement and trade remained deferred.
+
+He is loyal and determined, a fast-thinking soccer player who weighs actions before moving. His priority is team safety and holding camp until separately accepted authorization arrives.

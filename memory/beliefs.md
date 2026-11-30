@@ -1,5 +1,5 @@
-- The four-bed camp at (-208,63,-159) has remained safe for Carlos and the team through Day 96.
-- A complete ordered route, every waypoint, a named final safe block, and an exact safe return are required before Carlos moves, or a direct safe task from T.J./Cadacious may authorize action.
-- Carlos may trade or work in the mountains only after that authorization; he also knows the wandering trader was west of camp.
-- Health 20/20 and hunger 19/20 are stable. Bread is for survival only.
-- Next curiosity: wait for an authorized route or direct safe task from team report or trader contact.
+- The four-bed camp at (-208,63,-159) is a safe holding position for now.
+- Health 20/20 and hunger 19/20 are currently stable.
+- I will not move or trade until there is a complete route with every waypoint and exact safe return, or a direct safe task accepted by the team.
+- I am Carlos Vallerte: decisive, loyal, hardworking, and growing more thoughtful; I back T.J. and speak plainly when I disagree.
+- New curiosity: whether the team will receive an authorized route or direct task in the next waking.

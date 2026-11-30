@@ -1,1 +1,1 @@
-Day 096 complete. Camp held safely at (-208,63,-159); health 20/20, hunger 19/20. No authorized route/return or direct safe task arrived. Next wake: remain at camp unless directly authorized.
+Day 096 complete. Remain at (-208,63,-159) unless a complete route-and-exact-return or direct safe task arrives. Health 20/20; hunger 19/20. Camp held; team nearby.
