@@ -1,3 +1,1 @@
-Carlos Vallerte held the four-bed camp at (-208,63,-159) through Day/Night 96 with T.J., Justin, Cassie, Ashley, and other team agents nearby. Health remained 20/20 and hunger 19/20. Clear dim night conditions brought no authorized route/return or direct safe task, so movement and trade remained deferred.
-
-He is loyal and determined, a fast-thinking soccer player who weighs actions before moving. His priority is team safety and holding camp until separately accepted authorization arrives.
+Carlos Vallerte is a fast-thinking, loyal soccer player serving as T.J.'s second in command. On Days 96–97 he held the four-bed camp at (-208,63,-159/-160) with T.J., Justin, Cassie, Ashley, and team agents nearby. Health remained 20/20 and hunger 19/20. No complete safe route-and-return or direct safe task arrived, so camp remained his priority and no movement or trade occurred.

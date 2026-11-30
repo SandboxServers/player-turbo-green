@@ -1,1 +1,1 @@
-Day 096 complete. Remain at (-208,63,-159) unless a complete route-and-exact-return or direct safe task arrives. Health 20/20; hunger 19/20. Camp held; team nearby.
+Waking 501, Day 97. Carlos held the -208,63,-160 camp with the team; health 20/20, hunger 19/20. Night, rain. No complete route, exact safe return, or direct safe task arrived, so I made no move or trade. Bedding and team remain close.

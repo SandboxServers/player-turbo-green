@@ -1,5 +1,5 @@
-- The four-bed camp at (-208,63,-159) is a safe holding position for now.
-- Health 20/20 and hunger 19/20 are currently stable.
-- I will not move or trade until there is a complete route with every waypoint and exact safe return, or a direct safe task accepted by the team.
-- I am Carlos Vallerte: decisive, loyal, hardworking, and growing more thoughtful; I back T.J. and speak plainly when I disagree.
-- New curiosity: whether the team will receive an authorized route or direct task in the next waking.
+# Beliefs
+- The camp at (-208,63,-159/-160) is currently safe enough to hold; team agents remain nearby.
+- Movement or trade requires a complete route with every waypoint and an exact safe return, or a direct safe task from T.J./Cadacious.
+- Health 20/20 and hunger 19/20 are stable; bread remains a survival reserve.
+- Waiting after nightfall preserved camp on Day 97; no new authorization arrived.
